@@ -1,0 +1,50 @@
+2026-12-02 00:12:32,666 INFO atlas: SHORT: Cahokia's Woodhenge: The Prehistoric Sun Calendar That Predates Stonehenge — The ancient American calendar hidden in plain sight (linked: False)
+2026-12-02 00:12:33,575 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 00:12:33,580 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-02 00:13:03,748 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-02 00:13:03,750 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-02 00:13:04,730 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-02 00:13:04,731 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-02 00:13:12,947 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-02 00:13:12,948 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-02 00:13:29,161 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-02 00:13:29,163 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-02 00:13:37,311 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-02 00:13:37,318 INFO pipeline.research: Wikipedia research brief: 5290 chars from Cahokia Woodhenge — Wikipedia, Mound 72 — Wikipedia, Cahokia — Wikipedia
+2026-12-02 00:13:41,209 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-02 00:13:44,722 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-02 00:13:44,728 INFO pipeline.writer: Fact-check round 1: verdict=revise, 1 serious / 1 total issues
+2026-12-02 00:13:47,934 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-02 00:13:49,471 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-02 00:13:49,475 INFO pipeline.writer: Fact-check round 2: verdict=pass, 0 serious / 0 total issues
+2026-12-02 00:13:49,475 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-02 00:13:49,476 INFO pipeline.voice: TTS chunk 1/1 (81 words, scenes 1-5)
+2026-12-02 00:14:00,397 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-02 00:14:01,358 INFO pipeline.voice: Narration: 37.1s across 5 scenes
+2026-12-02 00:14:01,923 INFO pipeline.visuals: Shot 'sunlight through ancient forest' -> Pixabay video
+2026-12-02 00:14:02,171 INFO pipeline.visuals: Shot 'sunlight through ancient forest' -> Pixabay video
+2026-12-02 00:14:02,917 INFO pipeline.visuals: Shot 'Cahokia Mounds illustration' -> Wikimedia Commons image
+2026-12-02 00:14:03,189 INFO pipeline.visuals: Shot 'Cahokia Mounds illustration' -> Wikimedia Commons image
+2026-12-02 00:14:03,466 INFO pipeline.visuals: Shot 'Cahokia Mounds illustration' -> Wikimedia Commons image
+2026-12-02 00:14:04,088 INFO pipeline.visuals: Shot 'Monks Mound Cahokia' -> Wikimedia Commons image
+2026-12-02 00:14:04,390 INFO pipeline.visuals: Shot 'Monks Mound Cahokia' -> Wikimedia Commons image
+2026-12-02 00:14:04,648 INFO pipeline.visuals: Shot 'Monks Mound Cahokia' -> Wikimedia Commons image
+2026-12-02 00:14:04,914 INFO pipeline.visuals: Shot 'Monks Mound Cahokia' -> Wikimedia Commons image
+2026-12-02 00:14:05,420 INFO pipeline.visuals: Shot 'heavy timber log close up' -> Pixabay video
+2026-12-02 00:14:05,600 INFO pipeline.visuals: Shot 'heavy timber log close up' -> Pixabay video
+2026-12-02 00:14:06,743 INFO pipeline.visuals: Shot 'foggy ancient landscape' -> Pixabay video
+2026-12-02 00:14:06,913 INFO pipeline.visuals: Shot 'foggy ancient landscape' -> Pixabay video
+2026-12-02 00:14:07,075 INFO pipeline.render: Caption self-test passed
+2026-12-02 00:14:34,853 INFO pipeline.render: Rendered 13 shot segments
+2026-12-02 00:14:35,267 INFO pipeline.render: Music: atlas-unknown.mp3
+2026-12-02 00:14:53,576 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-cahokia-woodhenge-s1/cahokia-woodhenge-s1.mp4 (38.1s)
+2026-12-02 00:14:55,809 INFO pipeline.youtube: Upload 42%
+2026-12-02 00:14:56,217 INFO pipeline.youtube: Upload 85%
+2026-12-02 00:14:56,952 INFO pipeline.youtube: Uploaded video MHUWHWnjkpw (private, publishAt 2026-12-02T13:00:00.000Z)
+2026-12-02 00:14:57,004 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-02 00:14:57,004 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-02 00:14:58,625 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-02 00:15:37,469 INFO pipeline.facebook: Facebook Reel 1827719908452046 (published)
+2026-12-02 00:15:40,586 INFO pipeline.facebook: Facebook image post 111081986933784_1153659017400250
+2026-12-02 00:15:44,950 INFO pipeline.facebook: Facebook Story 1148652311475766
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-cahokia-woodhenge-s1
