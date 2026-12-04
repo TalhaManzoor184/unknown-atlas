@@ -507,6 +507,25 @@
         "facebook_errors": [],
         "posted_on": "2026-12-03"
       }
+    },
+    "derweze-crater#0": {
+      "title": "Can You Put Out an Endless Fire?",
+      "video_id": "Avb9SBmMPo8",
+      "url": "https://youtu.be/Avb9SBmMPo8",
+      "privacy": "private",
+      "publish_at": "2026-12-04T13:00:00.000Z",
+      "seconds": 39,
+      "parent": "derweze-crater",
+      "at": "2026-12-04T06:39:56+00:00",
+      "facebook": {
+        "reel_id": "1840714336853704",
+        "reel_state": "published",
+        "reel_publish_at": "",
+        "photo_post_id": "111081986933784_1156120993820719",
+        "story_id": "1139845165510293",
+        "facebook_errors": [],
+        "posted_on": "2026-12-04"
+      }
     }
   }
 }
