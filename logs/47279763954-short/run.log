@@ -1,0 +1,56 @@
+2026-12-04 06:14:51,215 INFO atlas: SHORT: Mapping the Darvaza Crater: Inside the Endless Underground Fire — Can we put out a 50-year-old gas crater fire? (linked: False)
+2026-12-04 06:14:52,465 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-04 06:14:52,469 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-04 06:15:22,608 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-04 06:15:22,610 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-04 06:17:41,904 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-04 06:17:41,912 INFO pipeline.research: Wikipedia research brief: 9176 chars from Turkmenistan — Wikipedia, Coal-seam fire — Wikipedia, Darvaza gas crater — Wikipedia
+2026-12-04 06:17:42,722 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-04 06:17:42,723 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-04 06:17:53,796 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-04 06:17:53,800 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-04 06:19:30,948 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-04 06:23:58,922 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-04 06:23:58,930 INFO pipeline.writer: Fact-check round 1: verdict=revise, 1 serious / 1 total issues
+2026-12-04 06:24:01,395 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-04 06:24:01,397 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-04 06:28:10,899 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-04 06:28:14,346 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-04 06:28:14,347 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-04 06:38:22,464 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-04 06:38:44,092 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-04 06:38:44,093 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-04 06:38:49,144 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-04 06:38:49,150 INFO pipeline.writer: Fact-check round 2: verdict=pass, 0 serious / 0 total issues
+2026-12-04 06:38:49,151 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-04 06:38:49,151 INFO pipeline.voice: TTS chunk 1/1 (83 words, scenes 1-5)
+2026-12-04 06:38:59,855 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-04 06:39:00,874 INFO pipeline.voice: Narration: 38.5s across 5 scenes
+2026-12-04 06:39:01,114 INFO pipeline.visuals: Shot 'burning crater fire vertical' -> Pixabay video
+2026-12-04 06:39:01,284 INFO pipeline.visuals: Shot 'burning crater fire vertical' -> Pixabay video
+2026-12-04 06:39:01,519 INFO pipeline.visuals: Shot 'desert night fire drone vertical' -> Pixabay video
+2026-12-04 06:39:01,612 INFO pipeline.visuals: Shot 'desert night fire drone vertical' -> Pixabay video
+2026-12-04 06:39:01,715 INFO pipeline.visuals: Shot 'desert night fire drone vertical' -> Pixabay video
+2026-12-04 06:39:01,927 INFO pipeline.visuals: Shot 'gas drilling rig desert vertical' -> Pixabay video
+2026-12-04 06:39:02,041 INFO pipeline.visuals: Shot 'gas drilling rig desert vertical' -> Pixabay video
+2026-12-04 06:39:02,116 INFO pipeline.visuals: Shot 'gas drilling rig desert vertical' -> Pixabay video
+2026-12-04 06:39:02,571 INFO pipeline.visuals: Shot 'embers glowing darkness vertical' -> Pixabay video
+2026-12-04 06:39:02,691 INFO pipeline.visuals: Shot 'embers glowing darkness vertical' -> Pixabay video
+2026-12-04 06:39:02,875 INFO pipeline.visuals: Shot 'satellite infrared earth vertical' -> Pixabay video
+2026-12-04 06:39:03,072 INFO pipeline.visuals: Shot 'satellite infrared earth vertical' -> Pixabay video
+2026-12-04 06:39:03,194 INFO pipeline.visuals: Shot 'satellite infrared earth vertical' -> Pixabay video
+2026-12-04 06:39:03,307 INFO pipeline.visuals: Shot 'satellite infrared earth vertical' -> Pixabay video
+2026-12-04 06:39:03,509 INFO pipeline.render: Caption self-test passed
+2026-12-04 06:39:33,469 INFO pipeline.render: Rendered 14 shot segments
+2026-12-04 06:39:33,816 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-04 06:39:53,939 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-derweze-crater-s1/derweze-crater-s1.mp4 (39.5s)
+2026-12-04 06:39:56,026 INFO pipeline.youtube: Upload 36%
+2026-12-04 06:39:56,217 INFO pipeline.youtube: Upload 72%
+2026-12-04 06:39:56,727 INFO pipeline.youtube: Uploaded video Avb9SBmMPo8 (private, publishAt 2026-12-04T13:00:00.000Z)
+2026-12-04 06:39:56,754 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-04 06:39:56,754 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-04 06:39:58,495 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-04 06:40:39,711 INFO pipeline.facebook: Facebook Reel 1840714336853704 (published)
+2026-12-04 06:40:41,960 INFO pipeline.facebook: Facebook image post 111081986933784_1156120993820719
+2026-12-04 06:40:45,442 INFO pipeline.facebook: Facebook Story 1139845165510293
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-derweze-crater-s1
