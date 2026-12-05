@@ -526,6 +526,25 @@
         "facebook_errors": [],
         "posted_on": "2026-12-04"
       }
+    },
+    "derweze-crater#1": {
+      "title": "Descending into Earth's Door to Hell",
+      "video_id": "KfUU9DwDm9Y",
+      "url": "https://youtu.be/KfUU9DwDm9Y",
+      "privacy": "private",
+      "publish_at": "2026-12-06T13:00:00.000Z",
+      "seconds": 36,
+      "parent": "derweze-crater",
+      "at": "2026-12-05T14:49:00+00:00",
+      "facebook": {
+        "reel_id": "1843103197010684",
+        "reel_state": "published",
+        "reel_publish_at": "",
+        "photo_post_id": "111081986933784_1157647603668058",
+        "story_id": "1711981433939748",
+        "facebook_errors": [],
+        "posted_on": "2026-12-05"
+      }
     }
   }
 }
