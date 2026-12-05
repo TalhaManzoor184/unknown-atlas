@@ -1,0 +1,38 @@
+2026-12-05 14:39:38,372 INFO atlas: SHORT: Mapping the Darvaza Crater: Inside the Endless Underground Fire — Descending into Earth's Door to Hell (linked: False)
+2026-12-05 14:44:15,039 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-05 14:44:15,168 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-05 14:44:15,173 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-05 14:44:45,311 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-05 14:44:45,312 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-05 14:48:02,962 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-05 14:48:02,970 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-05 14:48:02,971 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-05 14:48:02,971 INFO pipeline.voice: TTS chunk 1/1 (72 words, scenes 1-5)
+2026-12-05 14:48:14,117 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-05 14:48:14,814 INFO pipeline.voice: Narration: 35.1s across 5 scenes
+2026-12-05 14:48:15,497 INFO pipeline.visuals: Shot 'Darvaza gas crater night fire' -> Wikimedia Commons image
+2026-12-05 14:48:19,809 INFO pipeline.visuals: Shot 'Darvaza gas crater night fire' -> Wikimedia Commons image
+2026-12-05 14:48:20,284 INFO pipeline.visuals: Shot 'desert crater flames glowing' -> Pixabay video
+2026-12-05 14:48:20,415 INFO pipeline.visuals: Shot 'desert crater flames glowing' -> Pixabay video
+2026-12-05 14:48:20,816 INFO pipeline.visuals: Shot 'fire proximity suit silver reflective' -> Pixabay video
+2026-12-05 14:48:21,007 INFO pipeline.visuals: Shot 'fire proximity suit silver reflective' -> Pixabay video
+2026-12-05 14:48:21,237 INFO pipeline.visuals: Shot 'fire proximity suit silver reflective' -> Pixabay video
+2026-12-05 14:48:21,775 INFO pipeline.visuals: Shot 'collecting soil sample laboratory spoon' -> Pixabay video
+2026-12-05 14:48:22,132 INFO pipeline.visuals: Shot 'collecting soil sample laboratory spoon' -> Pixabay video
+2026-12-05 14:48:22,264 INFO pipeline.visuals: Shot 'collecting soil sample laboratory spoon' -> Pixabay video
+2026-12-05 14:48:23,661 INFO pipeline.visuals: Shot 'Darvaza crater glowing rim night' -> Wikimedia Commons image
+2026-12-05 14:48:24,261 INFO pipeline.visuals: Shot 'Darvaza crater glowing rim night' -> Wikimedia Commons image
+2026-12-05 14:48:24,712 INFO pipeline.visuals: Shot 'Darvaza crater glowing rim night' -> Wikimedia Commons image
+2026-12-05 14:48:24,955 INFO pipeline.render: Caption self-test passed
+2026-12-05 14:48:44,477 INFO pipeline.render: Rendered 13 shot segments
+2026-12-05 14:48:44,704 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-05 14:48:57,257 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-derweze-crater-s2/derweze-crater-s2.mp4 (36.1s)
+2026-12-05 14:48:59,554 INFO pipeline.youtube: Upload 67%
+2026-12-05 14:49:00,193 INFO pipeline.youtube: Uploaded video KfUU9DwDm9Y (private, publishAt 2026-12-06T13:00:00.000Z)
+2026-12-05 14:49:00,217 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-05 14:49:00,217 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-05 14:52:09,359 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-05 14:52:48,069 INFO pipeline.facebook: Facebook Reel 1843103197010684 (published)
+2026-12-05 14:52:51,615 INFO pipeline.facebook: Facebook image post 111081986933784_1157647603668058
+2026-12-05 14:52:56,541 INFO pipeline.facebook: Facebook Story 1711981433939748
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-derweze-crater-s2
