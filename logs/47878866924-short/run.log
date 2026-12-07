@@ -1,0 +1,46 @@
+2026-12-07 17:27:20,260 INFO atlas: SHORT: The Blue Holes of the Bahamas: Time Capsules of the Ice Age — Finding Ice Age fossils underwater (linked: False)
+2026-12-07 17:27:25,409 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-07 17:27:25,414 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-07 17:27:34,235 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-07 17:27:34,236 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-07 17:28:04,375 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-07 17:28:04,379 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-07 17:28:19,296 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-07 17:28:19,418 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-07 17:28:19,419 WARNING pipeline.gemini: Gemini quota limit on gemini-3.5-flash-lite + google_search; retry 1 in 30s
+2026-12-07 17:28:49,548 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-07 17:28:49,549 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-07 17:28:54,673 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-07 17:28:54,677 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-07 17:28:54,678 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-07 17:28:54,678 INFO pipeline.voice: TTS chunk 1/1 (71 words, scenes 1-5)
+2026-12-07 17:29:04,561 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-07 17:29:05,546 INFO pipeline.voice: Narration: 32.9s across 5 scenes
+2026-12-07 17:29:05,978 INFO pipeline.visuals: Shot 'underwater sinkhole blue hole' -> Pixabay video
+2026-12-07 17:29:06,141 INFO pipeline.visuals: Shot 'underwater sinkhole blue hole' -> Pixabay video
+2026-12-07 17:29:06,336 INFO pipeline.visuals: Shot 'underwater limestone cave stalactites' -> Pixabay video
+2026-12-07 17:29:06,467 INFO pipeline.visuals: Shot 'underwater limestone cave stalactites' -> Pixabay video
+2026-12-07 17:29:06,746 INFO pipeline.visuals: Shot 'underwater dark ocean layer' -> Pixabay video
+2026-12-07 17:29:06,934 INFO pipeline.visuals: Shot 'underwater dark ocean layer' -> Pixabay video
+2026-12-07 17:29:07,083 INFO pipeline.visuals: Shot 'ancient fossil underwater cave' -> Pixabay video
+2026-12-07 17:29:07,486 INFO pipeline.visuals: Shot 'ancient fossil underwater cave' -> Pixabay video
+2026-12-07 17:29:07,657 INFO pipeline.visuals: Shot 'diver exploring blue hole' -> Pixabay video
+2026-12-07 17:29:07,749 INFO pipeline.visuals: Shot 'diver exploring blue hole' -> Pixabay video
+2026-12-07 17:29:08,330 INFO pipeline.visuals: Shot 'diver exploring blue hole' -> Pixabay video
+2026-12-07 17:29:08,471 INFO pipeline.render: Caption self-test passed
+2026-12-07 17:29:39,206 INFO pipeline.render: Rendered 11 shot segments
+2026-12-07 17:29:39,459 INFO pipeline.render: Music: atlas-unknown.mp3
+2026-12-07 17:30:02,210 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-bahama-blue-holes-s2/bahama-blue-holes-s2.mp4 (33.9s)
+2026-12-07 17:30:04,539 INFO pipeline.youtube: Upload 26%
+2026-12-07 17:30:04,737 INFO pipeline.youtube: Upload 52%
+2026-12-07 17:30:05,005 INFO pipeline.youtube: Upload 79%
+2026-12-07 17:30:05,547 INFO pipeline.youtube: Uploaded video U7EPY-ZMEP4 (private, publishAt 2026-12-08T13:00:00.000Z)
+2026-12-07 17:30:05,566 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-07 17:30:05,567 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-07 17:30:06,649 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-07 17:30:06,650 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 1 in 8s
+2026-12-07 17:30:26,086 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-07 17:31:08,541 INFO pipeline.facebook: Facebook Reel 1143956341784272 (published)
+2026-12-07 17:31:11,658 INFO pipeline.facebook: Facebook image post 111081986933784_1160083846757767
+2026-12-07 17:31:16,260 INFO pipeline.facebook: Facebook Story 2229973567591048
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-bahama-blue-holes-s2
