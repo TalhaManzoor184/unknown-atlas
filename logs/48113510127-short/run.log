@@ -1,0 +1,57 @@
+2026-12-08 17:03:46,771 INFO atlas: SHORT: Bog Bodies of Northern Europe: Preserved Faces from 2,000 Years Ago — Why do peat bogs preserve human skin for millennia? (linked: False)
+2026-12-08 17:03:47,620 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-08 17:03:47,625 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-08 17:04:17,761 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-08 17:04:17,762 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-08 17:04:19,395 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-08 17:04:19,396 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-08 17:04:28,134 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-08 17:04:28,136 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-08 17:04:44,560 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-08 17:04:44,561 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-08 17:04:47,240 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-08 17:04:47,242 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 4 in 32s
+2026-12-08 17:05:56,886 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-08 17:05:56,891 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 5 in 64s
+2026-12-08 17:07:17,151 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-08 17:07:17,157 INFO pipeline.research: Wikipedia research brief: 6006 chars from Bog body — Wikipedia, List of bog bodies — Wikipedia, North (poetry collection) — Wikipedia
+2026-12-08 17:07:24,242 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-08 17:07:24,243 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 1 in 8s
+2026-12-08 17:07:42,659 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-08 17:07:52,554 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-08 17:07:52,559 INFO pipeline.writer: Fact-check round 1: verdict=revise, 1 serious / 2 total issues
+2026-12-08 17:08:03,458 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-08 17:08:12,716 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-08 17:08:12,720 INFO pipeline.writer: Fact-check round 2: verdict=pass, 0 serious / 0 total issues
+2026-12-08 17:08:12,721 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-08 17:08:12,721 INFO pipeline.voice: TTS chunk 1/1 (82 words, scenes 1-5)
+2026-12-08 17:08:23,480 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-08 17:08:24,470 INFO pipeline.voice: Narration: 35.4s across 5 scenes
+2026-12-08 17:08:25,433 INFO pipeline.visuals: Shot 'Tollund Man head close up' -> Wikimedia Commons image
+2026-12-08 17:08:26,217 INFO pipeline.visuals: Shot 'Tollund Man head close up' -> Wikimedia Commons image
+2026-12-08 17:08:26,532 INFO pipeline.visuals: Shot 'Tollund Man head close up' -> Wikimedia Commons image
+2026-12-08 17:08:27,127 INFO pipeline.visuals: Shot 'dark peat bog landscape mist' -> Pixabay video
+2026-12-08 17:08:27,328 INFO pipeline.visuals: Shot 'dark peat bog landscape mist' -> Pixabay video
+2026-12-08 17:08:27,965 INFO pipeline.visuals: Shot 'acid water peat moss texture' -> Pixabay video
+2026-12-08 17:08:28,232 INFO pipeline.visuals: Shot 'acid water peat moss texture' -> Pixabay video
+2026-12-08 17:08:28,606 INFO pipeline.visuals: Shot 'cold winter bog water freezing' -> Pixabay video
+2026-12-08 17:08:28,792 INFO pipeline.visuals: Shot 'cold winter bog water freezing' -> Pixabay video
+2026-12-08 17:08:29,002 INFO pipeline.visuals: Shot 'cold winter bog water freezing' -> Pixabay video
+2026-12-08 17:08:30,716 INFO pipeline.visuals: Shot 'Grauballe Man face' -> Wikimedia Commons image
+2026-12-08 17:08:31,104 INFO pipeline.visuals: Shot 'Grauballe Man face' -> Wikimedia Commons image
+2026-12-08 17:08:32,504 INFO pipeline.visuals: Shot 'Grauballe Man face' -> Wikimedia Commons image
+2026-12-08 17:08:32,662 INFO pipeline.render: Caption self-test passed
+2026-12-08 17:09:04,302 INFO pipeline.render: Rendered 13 shot segments
+2026-12-08 17:09:04,749 INFO pipeline.render: Music: atlas-unknown.mp3
+2026-12-08 17:09:23,409 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-pols-aarhus-s1/pols-aarhus-s1.mp4 (36.4s)
+2026-12-08 17:09:26,506 INFO pipeline.youtube: Upload 38%
+2026-12-08 17:09:27,210 INFO pipeline.youtube: Upload 76%
+2026-12-08 17:09:27,996 INFO pipeline.youtube: Uploaded video V7Ot0FYMblI (private, publishAt 2026-12-09T13:00:00.000Z)
+2026-12-08 17:09:28,075 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-08 17:09:28,076 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-08 17:09:31,942 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-08 17:09:39,868 ERROR pipeline.facebook: Facebook reel failed: Facebook reel status failed (400): {'message': "Unsupported get request. Object with ID '1167299002513450' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'Ac0l1PMO5ZcuaCEEnAk-zAk'}
+2026-12-08 17:09:44,110 INFO pipeline.facebook: Facebook image post 111081986933784_1161189913313827
+2026-12-08 17:09:48,829 INFO pipeline.facebook: Facebook Story 1667386528122129
+::warning title=Facebook posting problem::reel: Facebook reel status failed (400): {'message': "Unsupported get request. Object with ID '1167299002513450' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api", 'type': 'GraphMethodException', 'code': 100, 'error_subcode': 33, 'fbtrace_id': 'Ac0l1PMO5ZcuaCEEnAk-zAk'}
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-pols-aarhus-s1
