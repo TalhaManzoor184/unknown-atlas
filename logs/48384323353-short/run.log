@@ -1,0 +1,47 @@
+2026-12-09 19:19:06,026 INFO atlas: SHORT: Bog Bodies of Northern Europe: Preserved Faces from 2,000 Years Ago — Meeting an Iron Age person face to face (linked: False)
+2026-12-09 19:22:50,344 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-09 19:22:50,509 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-09 19:22:50,513 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-09 19:23:20,698 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-09 19:23:20,699 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-09 19:24:48,307 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-09 19:24:48,314 INFO pipeline.writer: Fact-check round 1: verdict=revise, 1 serious / 2 total issues
+2026-12-09 19:27:40,831 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-09 19:27:46,664 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-09 19:27:46,669 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-09 19:30:19,699 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-09 19:30:19,707 INFO pipeline.writer: Fact-check round 2: verdict=revise, 0 serious / 1 total issues
+2026-12-09 19:30:19,708 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-09 19:30:19,708 INFO pipeline.voice: TTS chunk 1/1 (91 words, scenes 1-5)
+2026-12-09 19:30:31,322 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-09 19:30:32,309 INFO pipeline.voice: Narration: 39.8s across 5 scenes
+2026-12-09 19:30:33,067 INFO pipeline.visuals: Shot 'Tollund Man head close-up' -> Wikimedia Commons image
+2026-12-09 19:30:33,588 INFO pipeline.visuals: Shot 'Tollund Man head close-up' -> Wikimedia Commons image
+2026-12-09 19:30:33,873 INFO pipeline.visuals: Shot 'Tollund Man head close-up' -> Wikimedia Commons image
+2026-12-09 19:30:34,415 INFO pipeline.visuals: Shot 'peat bog mist' -> Pixabay video
+2026-12-09 19:30:34,590 INFO pipeline.visuals: Shot 'peat bog mist' -> Pixabay video
+2026-12-09 19:30:35,996 INFO pipeline.visuals: Shot 'dark peat water moss' -> Pixabay video
+2026-12-09 19:30:36,874 INFO pipeline.visuals: Shot 'dark peat water moss' -> Pixabay video
+2026-12-09 19:30:37,104 INFO pipeline.visuals: Shot 'dark peat water moss' -> Pixabay video
+2026-12-09 19:30:37,513 INFO pipeline.visuals: Shot 'frost winter swamp' -> Pixabay video
+2026-12-09 19:30:37,757 INFO pipeline.visuals: Shot 'frost winter swamp' -> Pixabay video
+2026-12-09 19:30:40,077 INFO pipeline.visuals: Shot 'Tollund Man side profile' -> Wikimedia Commons image
+2026-12-09 19:30:40,533 INFO pipeline.visuals: Shot 'Tollund Man side profile' -> Wikimedia Commons image
+2026-12-09 19:30:41,044 INFO pipeline.visuals: Shot 'Tollund Man side profile' -> Wikimedia Commons image
+2026-12-09 19:30:41,615 INFO pipeline.visuals: Shot 'Tollund Man side profile' -> Wikimedia Commons image
+2026-12-09 19:30:41,719 INFO pipeline.render: Caption self-test passed
+2026-12-09 19:31:13,320 INFO pipeline.render: Rendered 14 shot segments
+2026-12-09 19:31:13,902 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-09 19:31:35,963 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-pols-aarhus-s2/pols-aarhus-s2.mp4 (40.8s)
+2026-12-09 19:31:38,523 INFO pipeline.youtube: Upload 21%
+2026-12-09 19:31:38,797 INFO pipeline.youtube: Upload 42%
+2026-12-09 19:31:39,063 INFO pipeline.youtube: Upload 63%
+2026-12-09 19:31:39,335 INFO pipeline.youtube: Upload 84%
+2026-12-09 19:31:40,256 INFO pipeline.youtube: Uploaded video Nb1l9DypNlw (private, publishAt 2026-12-10T13:00:00.000Z)
+2026-12-09 19:31:40,286 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-09 19:31:40,286 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-09 19:32:38,055 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-09 19:33:18,074 INFO pipeline.facebook: Facebook Reel 2270149473564454 (published)
+2026-12-09 19:33:21,808 INFO pipeline.facebook: Facebook image post 111081986933784_1162432539856231
+2026-12-09 19:33:25,953 INFO pipeline.facebook: Facebook Story 1460724752707615
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-pols-aarhus-s2
