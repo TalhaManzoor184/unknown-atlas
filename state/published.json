@@ -620,6 +620,25 @@
         "facebook_errors": [],
         "posted_on": "2026-12-09"
       }
+    },
+    "lake-anemon-clathrate-burp#0": {
+      "title": "The Lake That Exhaled Death",
+      "video_id": "Xu5O9YOYv3U",
+      "url": "https://youtu.be/Xu5O9YOYv3U",
+      "privacy": "private",
+      "publish_at": "2026-12-11T13:00:00.000Z",
+      "seconds": 48,
+      "parent": "lake-anemon-clathrate-burp",
+      "at": "2026-12-10T21:17:43+00:00",
+      "facebook": {
+        "reel_id": "1689685572649635",
+        "reel_state": "published",
+        "reel_publish_at": "",
+        "photo_post_id": "111081986933784_1163578236408328",
+        "story_id": "1492171236211014",
+        "facebook_errors": [],
+        "posted_on": "2026-12-10"
+      }
     }
   }
 }
