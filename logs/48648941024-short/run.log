@@ -1,0 +1,56 @@
+2026-12-10 21:14:24,485 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-10 21:14:24,489 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-10 21:14:54,625 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-10 21:14:54,626 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-10 21:15:10,986 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-10 21:15:11,008 INFO pipeline.topics: Added 6 auto-generated topics
+2026-12-10 21:15:11,008 INFO atlas: SHORT: Lake Nyos: The Night a Lake Smothered 1,700 People — The lake that suffocated 1,700 people in their sleep without a sound (linked: False)
+2026-12-10 21:15:11,008 WARNING pipeline.research: Google Search grounding not available (Google Search grounding unavailable earlier in this run) — researching from Wikipedia instead
+2026-12-10 21:15:38,237 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-10 21:15:38,241 INFO pipeline.research: Wikipedia research brief: 11897 chars from Lake Nyos — Wikipedia, Lake Nyos disaster — Wikipedia, Limnic eruption — Wikipedia
+2026-12-10 21:15:40,409 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-10 21:15:40,411 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-10 21:15:49,482 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-10 21:15:49,483 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-10 21:16:06,608 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-10 21:16:06,609 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-10 21:16:16,611 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-10 21:16:18,803 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-10 21:16:18,810 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-10 21:16:18,811 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-10 21:16:18,811 INFO pipeline.voice: TTS chunk 1/1 (96 words, scenes 1-5)
+2026-12-10 21:16:31,823 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-10 21:16:32,729 INFO pipeline.voice: Narration: 47.3s across 5 scenes
+2026-12-10 21:16:33,971 INFO pipeline.visuals: Shot 'Lake Nyos red water' -> Wikimedia Commons image
+2026-12-10 21:16:34,346 INFO pipeline.visuals: Shot 'Lake Nyos red water' -> Wikimedia Commons image
+2026-12-10 21:16:34,732 INFO pipeline.visuals: Shot 'Lake Nyos red water' -> Wikimedia Commons image
+2026-12-10 21:16:35,148 INFO pipeline.visuals: Shot 'fog rolling over valley' -> Pixabay video
+2026-12-10 21:16:35,281 INFO pipeline.visuals: Shot 'fog rolling over valley' -> Pixabay video
+2026-12-10 21:16:35,464 INFO pipeline.visuals: Shot 'fog rolling over valley' -> Pixabay video
+2026-12-10 21:16:36,124 INFO pipeline.visuals: Shot 'fog rolling over valley' -> Pixabay video
+2026-12-10 21:16:37,065 INFO pipeline.visuals: Shot 'Cameroon landscape village' -> Wikimedia Commons image
+2026-12-10 21:16:38,383 INFO pipeline.visuals: Shot 'Cameroon landscape village' -> Wikimedia Commons image
+2026-12-10 21:16:38,714 INFO pipeline.visuals: Shot 'Cameroon landscape village' -> Wikimedia Commons image
+2026-12-10 21:16:39,086 INFO pipeline.visuals: Shot 'fizzy bubbles water macro' -> Pixabay video
+2026-12-10 21:16:40,428 INFO pipeline.visuals: Shot 'fizzy bubbles water macro' -> Pixabay video
+2026-12-10 21:16:40,903 INFO pipeline.visuals: Shot 'fizzy bubbles water macro' -> Pixabay video
+2026-12-10 21:16:41,281 INFO pipeline.visuals: Shot 'fizzy bubbles water macro' -> Pixabay video
+2026-12-10 21:16:42,902 INFO pipeline.visuals: Shot 'water pipe fountain lake' -> Pixabay video
+2026-12-10 21:16:43,389 INFO pipeline.visuals: Shot 'water pipe fountain lake' -> Pixabay video
+2026-12-10 21:16:43,574 INFO pipeline.visuals: Shot 'water pipe fountain lake' -> Pixabay video
+2026-12-10 21:16:43,717 INFO pipeline.render: Caption self-test passed
+2026-12-10 21:17:15,542 INFO pipeline.render: Rendered 17 shot segments
+2026-12-10 21:17:15,980 INFO pipeline.render: Music: atlas-deep-field.mp3
+2026-12-10 21:17:38,262 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-lake-anemon-clathrate-burp-s1/lake-anemon-clathrate-burp-s1.mp4 (48.3s)
+2026-12-10 21:17:40,990 INFO pipeline.youtube: Upload 21%
+2026-12-10 21:17:41,336 INFO pipeline.youtube: Upload 43%
+2026-12-10 21:17:41,779 INFO pipeline.youtube: Upload 64%
+2026-12-10 21:17:42,568 INFO pipeline.youtube: Upload 86%
+2026-12-10 21:17:43,265 INFO pipeline.youtube: Uploaded video Xu5O9YOYv3U (private, publishAt 2026-12-11T13:00:00.000Z)
+2026-12-10 21:17:43,288 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-10 21:17:43,289 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-10 21:17:46,547 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-10 21:18:31,017 INFO pipeline.facebook: Facebook Reel 1689685572649635 (published)
+2026-12-10 21:18:34,150 INFO pipeline.facebook: Facebook image post 111081986933784_1163578236408328
+2026-12-10 21:18:40,587 INFO pipeline.facebook: Facebook Story 1492171236211014
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-lake-anemon-clathrate-burp-s1
