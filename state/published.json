@@ -639,6 +639,25 @@
         "facebook_errors": [],
         "posted_on": "2026-12-10"
       }
+    },
+    "lake-anemon-clathrate-burp#1": {
+      "title": "The Giant Gas Bomb Under Lake Kivu",
+      "video_id": "9bwylUamYLA",
+      "url": "https://youtu.be/9bwylUamYLA",
+      "privacy": "private",
+      "publish_at": "2026-12-12T13:00:00.000Z",
+      "seconds": 38,
+      "parent": "lake-anemon-clathrate-burp",
+      "at": "2026-12-11T22:20:54+00:00",
+      "facebook": {
+        "reel_id": "1875106633629226",
+        "reel_state": "published",
+        "reel_publish_at": "",
+        "photo_post_id": "111081986933784_1164746239624861",
+        "story_id": "1800288207703680",
+        "facebook_errors": [],
+        "posted_on": "2026-12-11"
+      }
     }
   }
 }
