@@ -1,0 +1,39 @@
+2026-12-11 22:18:16,546 INFO atlas: SHORT: Lake Nyos: The Night a Lake Smothered 1,700 People — The ticking gas bomb under Lake Kivu that could kill millions (linked: False)
+2026-12-11 22:18:53,089 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-11 22:18:53,202 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 22:18:53,206 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-11 22:19:23,331 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-11 22:19:23,332 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-11 22:19:59,252 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-11 22:19:59,257 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-11 22:19:59,257 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-11 22:19:59,261 INFO pipeline.voice: TTS chunk 1/1 (79 words, scenes 1-5)
+2026-12-11 22:20:10,788 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-11 22:20:11,464 INFO pipeline.voice: Narration: 37.0s across 5 scenes
+2026-12-11 22:20:11,806 INFO pipeline.visuals: Shot 'dark lake surface mist' -> Pixabay video
+2026-12-11 22:20:11,965 INFO pipeline.visuals: Shot 'dark lake surface mist' -> Pixabay video
+2026-12-11 22:20:12,137 INFO pipeline.visuals: Shot 'dark lake surface mist' -> Pixabay video
+2026-12-11 22:20:13,281 INFO pipeline.visuals: Shot 'Lake Nyos reddish water' -> Wikimedia Commons image
+2026-12-11 22:20:13,609 INFO pipeline.visuals: Shot 'Lake Nyos reddish water' -> Wikimedia Commons image
+2026-12-11 22:20:14,939 INFO pipeline.visuals: Shot 'Lake Kivu Central Africa map' -> Wikimedia Commons image
+2026-12-11 22:20:15,259 INFO pipeline.visuals: Shot 'Lake Kivu Central Africa map' -> Wikimedia Commons image
+2026-12-11 22:20:15,885 INFO pipeline.visuals: Shot 'Lake Kivu Central Africa map' -> Wikimedia Commons image
+2026-12-11 22:20:16,658 INFO pipeline.visuals: Shot 'volcano glowing lava night' -> Pixabay video
+2026-12-11 22:20:16,838 INFO pipeline.visuals: Shot 'volcano glowing lava night' -> Pixabay video
+2026-12-11 22:20:17,127 INFO pipeline.visuals: Shot 'aerial lake shoreline houses' -> Pixabay video
+2026-12-11 22:20:17,598 INFO pipeline.visuals: Shot 'aerial lake shoreline houses' -> Pixabay video
+2026-12-11 22:20:18,099 INFO pipeline.visuals: Shot 'aerial lake shoreline houses' -> Pixabay video
+2026-12-11 22:20:18,442 INFO pipeline.render: Caption self-test passed
+2026-12-11 22:20:37,772 INFO pipeline.render: Rendered 13 shot segments
+2026-12-11 22:20:38,132 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-11 22:20:51,272 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-lake-anemon-clathrate-burp-s2/lake-anemon-clathrate-burp-s2.mp4 (38.0s)
+2026-12-11 22:20:53,833 INFO pipeline.youtube: Upload 35%
+2026-12-11 22:20:54,211 INFO pipeline.youtube: Upload 71%
+2026-12-11 22:20:54,805 INFO pipeline.youtube: Uploaded video 9bwylUamYLA (private, publishAt 2026-12-12T13:00:00.000Z)
+2026-12-11 22:20:54,827 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-11 22:20:54,827 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-11 22:21:04,950 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-11 22:21:45,504 INFO pipeline.facebook: Facebook Reel 1875106633629226 (published)
+2026-12-11 22:21:50,102 INFO pipeline.facebook: Facebook image post 111081986933784_1164746239624861
+2026-12-11 22:21:56,510 INFO pipeline.facebook: Facebook Story 1800288207703680
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-lake-anemon-clathrate-burp-s2
