@@ -1,0 +1,46 @@
+2026-12-13 20:14:52,332 INFO atlas: SHORT: MV Joyita: The Unsinkable Pacific Ghost Ship — The chilling discovery inside the unsinkable MV Joyita's cabin (linked: False)
+2026-12-13 20:15:02,186 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-13 20:15:02,190 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-13 20:15:12,123 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-13 20:15:12,124 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-13 20:15:58,138 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-13 20:15:58,376 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-13 20:15:58,376 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-13 20:16:28,565 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-13 20:16:28,566 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-13 20:16:43,859 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-13 20:16:43,867 INFO pipeline.writer: Fact-check round 1: verdict=revise, 1 serious / 2 total issues
+2026-12-13 20:17:00,989 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-13 20:17:08,123 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-13 20:17:08,128 INFO pipeline.writer: Fact-check round 2: verdict=pass, 0 serious / 0 total issues
+2026-12-13 20:17:08,129 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-13 20:17:08,129 INFO pipeline.voice: TTS chunk 1/1 (70 words, scenes 1-5)
+2026-12-13 20:17:18,068 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-13 20:17:18,734 INFO pipeline.voice: Narration: 33.5s across 5 scenes
+2026-12-13 20:17:19,161 INFO pipeline.visuals: Shot 'MV Joyita' -> Wikimedia Commons image
+2026-12-13 20:17:19,357 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-13 20:17:19,358 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-13 20:17:19,358 WARNING pipeline.visuals: _ai failed for 'MV Joyita': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-13 20:17:20,291 INFO pipeline.visuals: Shot 'flooded ship interior' -> Pixabay video
+2026-12-13 20:17:20,626 INFO pipeline.visuals: Shot 'flooded ship interior' -> Pixabay video
+2026-12-13 20:17:21,012 INFO pipeline.visuals: Shot 'flooded ship interior' -> Pixabay video
+2026-12-13 20:17:21,774 INFO pipeline.visuals: Shot 'vintage analog clock' -> Pixabay video
+2026-12-13 20:17:22,061 INFO pipeline.visuals: Shot 'vintage analog clock' -> Pixabay video
+2026-12-13 20:17:22,340 INFO pipeline.visuals: Shot 'vintage analog clock' -> Pixabay video
+2026-12-13 20:17:22,853 INFO pipeline.visuals: Shot 'vintage medical bag' -> Pixabay video
+2026-12-13 20:17:23,129 INFO pipeline.visuals: Shot 'vintage medical bag' -> Pixabay video
+2026-12-13 20:17:24,120 INFO pipeline.visuals: Shot 'foggy ocean horizon' -> Pixabay video
+2026-12-13 20:17:24,522 INFO pipeline.visuals: Shot 'foggy ocean horizon' -> Pixabay video
+2026-12-13 20:17:24,619 INFO pipeline.render: Caption self-test passed
+2026-12-13 20:17:38,074 INFO pipeline.render: Rendered 12 shot segments
+2026-12-13 20:17:38,271 INFO pipeline.render: Music: atlas-unknown.mp3
+2026-12-13 20:17:48,294 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-joyita-ghost-ship-pacific-s2/joyita-ghost-ship-pacific-s2.mp4 (34.5s)
+2026-12-13 20:17:50,816 INFO pipeline.youtube: Upload 57%
+2026-12-13 20:17:51,495 INFO pipeline.youtube: Uploaded video 39kRh5lxjdE (private, publishAt 2026-12-14T13:00:00.000Z)
+2026-12-13 20:17:51,537 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-13 20:17:51,537 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-13 20:18:06,227 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-13 20:18:46,089 INFO pipeline.facebook: Facebook Reel 4857707497799229 (published)
+2026-12-13 20:18:49,760 INFO pipeline.facebook: Facebook image post 111081986933784_1166901702742648
+2026-12-13 20:18:54,092 INFO pipeline.facebook: Facebook Story 3140525462957271
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-joyita-ghost-ship-pacific-s2
