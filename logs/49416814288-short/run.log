@@ -1,0 +1,47 @@
+2026-12-14 23:12:32,985 INFO atlas: SHORT: The Casas del Turuñuelo: The Sacrificed Citadel of Tartessos — Archaeologists just uncovered human faces from a lost European civilization (linked: False)
+2026-12-14 23:12:33,883 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-14 23:12:33,888 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-14 23:13:04,059 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-14 23:13:04,060 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-14 23:13:59,711 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-14 23:13:59,717 INFO pipeline.research: Wikipedia research brief: 7135 chars from Turuñuelo — Wikipedia, List of archaeological sites by country — Wikipedia, 2023 in archaeology — Wikipedia
+2026-12-14 23:14:26,563 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-14 23:15:01,213 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-14 23:15:01,221 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-14 23:15:01,222 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-14 23:15:01,222 INFO pipeline.voice: TTS chunk 1/1 (84 words, scenes 1-5)
+2026-12-14 23:15:13,305 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-14 23:15:14,220 INFO pipeline.voice: Narration: 43.8s across 5 scenes
+2026-12-14 23:15:14,614 INFO pipeline.visuals: Shot 'archaeological excavation brush' -> Pixabay video
+2026-12-14 23:15:14,766 INFO pipeline.visuals: Shot 'archaeological excavation brush' -> Pixabay video
+2026-12-14 23:15:15,477 INFO pipeline.visuals: Shot 'archaeological excavation brush' -> Pixabay video
+2026-12-14 23:15:15,577 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-14 23:15:15,578 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-14 23:15:15,578 WARNING pipeline.visuals: _ai failed for 'ancient standing stone': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-14 23:15:16,947 INFO pipeline.visuals: Shot 'ancient standing stone' -> Wikimedia Commons image
+2026-12-14 23:15:22,958 INFO pipeline.visuals: Shot 'ancient standing stone' -> Wikimedia Commons image
+2026-12-14 23:15:23,546 INFO pipeline.visuals: Shot 'ancient standing stone' -> Wikimedia Commons image
+2026-12-14 23:15:26,531 INFO pipeline.visuals: Shot 'Guadiana Valley Spain map' -> Wikimedia Commons image
+2026-12-14 23:15:26,947 INFO pipeline.visuals: Shot 'Guadiana Valley Spain map' -> Wikimedia Commons image
+2026-12-14 23:15:27,819 INFO pipeline.visuals: Shot 'Guadiana Valley Spain map' -> Wikimedia Commons image
+2026-12-14 23:15:29,819 INFO pipeline.visuals: Shot 'ancient stone bust excavation' -> Wikimedia Commons image
+2026-12-14 23:15:30,467 INFO pipeline.visuals: Shot 'ancient stone bust excavation' -> Wikimedia Commons image
+2026-12-14 23:15:30,835 INFO pipeline.visuals: Shot 'ancient stone bust excavation' -> Wikimedia Commons image
+2026-12-14 23:15:31,818 INFO pipeline.visuals: Shot 'ancient carved goddess bust' -> Wikimedia Commons image
+2026-12-14 23:15:32,396 INFO pipeline.visuals: Shot 'ancient carved goddess bust' -> Wikimedia Commons image
+2026-12-14 23:15:32,979 INFO pipeline.visuals: Shot 'ancient carved goddess bust' -> Wikimedia Commons image
+2026-12-14 23:15:33,562 INFO pipeline.visuals: Shot 'ancient carved goddess bust' -> Pixabay image
+2026-12-14 23:15:33,701 INFO pipeline.render: Caption self-test passed
+2026-12-14 23:16:04,829 INFO pipeline.render: Rendered 16 shot segments
+2026-12-14 23:16:05,370 INFO pipeline.render: Music: atlas-unknown.mp3
+2026-12-14 23:16:25,335 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-tartessos-lost-iberian-sanctuary-s1/tartessos-lost-iberian-sanctuary-s1.mp4 (44.8s)
+2026-12-14 23:16:27,636 INFO pipeline.youtube: Upload 45%
+2026-12-14 23:16:27,807 INFO pipeline.youtube: Upload 90%
+2026-12-14 23:16:28,441 INFO pipeline.youtube: Uploaded video SstSYpmM5rs (private, publishAt 2026-12-15T13:00:00.000Z)
+2026-12-14 23:16:28,464 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-14 23:16:28,464 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-14 23:17:28,030 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-14 23:18:09,028 INFO pipeline.facebook: Facebook Reel 1536509098372244 (published)
+2026-12-14 23:18:13,522 INFO pipeline.facebook: Facebook image post 111081986933784_1168086155957536
+2026-12-14 23:18:18,530 INFO pipeline.facebook: Facebook Story 1199785902731085
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-tartessos-lost-iberian-sanctuary-s1
