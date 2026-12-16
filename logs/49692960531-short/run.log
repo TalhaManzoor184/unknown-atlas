@@ -1,0 +1,57 @@
+2026-12-16 01:28:25,612 INFO atlas: SHORT: The Casas del Turuñuelo: The Sacrificed Citadel of Tartessos — Why this 2,500-year-old sanctuary was buried after a massive ritual sacrifice (linked: False)
+2026-12-16 01:28:29,555 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-16 01:28:29,559 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-16 01:30:32,108 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-16 01:30:32,248 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-16 01:30:32,249 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-16 01:31:02,442 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-16 01:31:02,445 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-16 01:31:02,597 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-16 01:31:02,598 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-16 01:31:10,793 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-16 01:31:10,794 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-16 01:31:26,989 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-16 01:31:26,990 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-16 01:31:27,574 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-16 01:31:27,575 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 4 in 32s
+2026-12-16 01:32:01,112 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-16 01:32:01,120 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-16 01:32:01,121 INFO pipeline.voice: TTS: 6 scenes in 1 request(s)
+2026-12-16 01:32:01,121 INFO pipeline.voice: TTS chunk 1/1 (102 words, scenes 1-6)
+2026-12-16 01:32:14,563 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-16 01:32:15,413 INFO pipeline.voice: Narration: 48.3s across 6 scenes
+2026-12-16 01:32:15,807 INFO pipeline.visuals: Shot 'ancient fire ruins night' -> Pixabay video
+2026-12-16 01:32:16,016 INFO pipeline.visuals: Shot 'ancient fire ruins night' -> Pixabay video
+2026-12-16 01:32:17,655 INFO pipeline.visuals: Shot 'Casas del Turunuelo excavation' -> Wikimedia Commons image
+2026-12-16 01:32:18,428 INFO pipeline.visuals: Shot 'Casas del Turunuelo excavation' -> Wikimedia Commons image
+2026-12-16 01:32:18,825 INFO pipeline.visuals: Shot 'Casas del Turunuelo excavation' -> Wikimedia Commons image
+2026-12-16 01:32:19,123 INFO pipeline.visuals: Shot 'ancient stone staircase excavation' -> Pixabay video
+2026-12-16 01:32:19,660 INFO pipeline.visuals: Shot 'ancient stone staircase excavation' -> Pixabay video
+2026-12-16 01:32:19,738 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-16 01:32:19,739 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-16 01:32:19,739 WARNING pipeline.visuals: _ai failed for 'ancient earth mound burial': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-16 01:32:21,237 INFO pipeline.visuals: Shot 'ancient earth mound burial' -> Pixabay image
+2026-12-16 01:32:22,047 INFO pipeline.visuals: Shot 'ancient earth mound burial' -> Pixabay image
+2026-12-16 01:32:23,015 INFO pipeline.visuals: Shot 'ancient earth mound burial' -> Pixabay image
+2026-12-16 01:32:23,434 INFO pipeline.visuals: Shot 'ancient earth mound burial' -> Pixabay image
+2026-12-16 01:32:24,615 INFO pipeline.visuals: Shot 'Turunuelo stone bust relief' -> Pixabay image
+2026-12-16 01:32:25,040 INFO pipeline.visuals: Shot 'Turunuelo stone bust relief' -> Pixabay image
+2026-12-16 01:32:25,443 INFO pipeline.visuals: Shot 'Turunuelo stone bust relief' -> Pixabay image
+2026-12-16 01:32:26,285 INFO pipeline.visuals: Shot 'archaeological site aerial sunset' -> Pixabay video
+2026-12-16 01:32:26,539 INFO pipeline.visuals: Shot 'archaeological site aerial sunset' -> Pixabay video
+2026-12-16 01:32:27,697 INFO pipeline.visuals: Shot 'archaeological site aerial sunset' -> Pixabay video
+2026-12-16 01:32:27,875 INFO pipeline.render: Caption self-test passed
+2026-12-16 01:32:51,167 INFO pipeline.render: Rendered 17 shot segments
+2026-12-16 01:32:51,629 INFO pipeline.render: Music: atlas-tension.mp3
+2026-12-16 01:33:06,699 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-tartessos-lost-iberian-sanctuary-s2/tartessos-lost-iberian-sanctuary-s2.mp4 (49.3s)
+2026-12-16 01:33:09,080 INFO pipeline.youtube: Upload 32%
+2026-12-16 01:33:09,317 INFO pipeline.youtube: Upload 64%
+2026-12-16 01:33:09,551 INFO pipeline.youtube: Upload 97%
+2026-12-16 01:33:10,138 INFO pipeline.youtube: Uploaded video HSH1j5E5KB0 (private, publishAt 2026-12-16T13:00:00.000Z)
+2026-12-16 01:33:10,173 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-16 01:33:10,174 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-16 01:33:15,349 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-16 01:33:55,623 INFO pipeline.facebook: Facebook Reel 1153919640578245 (published)
+2026-12-16 01:34:00,172 INFO pipeline.facebook: Facebook image post 111081986933784_1169255522507266
+2026-12-16 01:34:05,614 INFO pipeline.facebook: Facebook Story 2321338511775316
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-tartessos-lost-iberian-sanctuary-s2
