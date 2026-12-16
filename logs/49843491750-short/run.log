@@ -1,0 +1,43 @@
+2026-12-16 16:16:12,208 INFO atlas: SHORT: The Eye of the Sahara: Nature's Giant Geologic Bullseye — Astronauts use this 25-mile landmark to navigate from space (linked: False)
+2026-12-16 16:16:13,284 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-16 16:16:13,288 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-16 16:16:43,427 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-16 16:16:43,428 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-16 16:16:45,081 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-16 16:16:45,082 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-16 16:16:53,284 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-16 16:16:53,285 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-16 16:17:09,500 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-16 16:17:09,501 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-16 16:17:22,726 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-16 16:17:22,729 INFO pipeline.research: Wikipedia research brief: 5856 chars from Richat Structure — Wikipedia, Western Sahara — Wikipedia, Mauritania — Wikipedia
+2026-12-16 16:17:26,802 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-16 16:17:28,717 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-16 16:17:28,723 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-16 16:17:28,724 INFO pipeline.voice: TTS: 4 scenes in 1 request(s)
+2026-12-16 16:17:28,724 INFO pipeline.voice: TTS chunk 1/1 (76 words, scenes 1-4)
+2026-12-16 16:17:38,459 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-16 16:17:39,036 INFO pipeline.voice: Narration: 32.8s across 4 scenes
+2026-12-16 16:17:39,339 INFO pipeline.visuals: Shot 'earth from space desert' -> Pixabay video
+2026-12-16 16:17:39,468 INFO pipeline.visuals: Shot 'earth from space desert' -> Pixabay video
+2026-12-16 16:17:39,613 INFO pipeline.visuals: Shot 'earth from space desert' -> Pixabay video
+2026-12-16 16:17:40,239 INFO pipeline.visuals: Shot 'desert aerial view' -> Pixabay video
+2026-12-16 16:17:40,458 INFO pipeline.visuals: Shot 'desert aerial view' -> Pixabay video
+2026-12-16 16:17:40,595 INFO pipeline.visuals: Shot 'desert aerial view' -> Pixabay video
+2026-12-16 16:17:40,908 INFO pipeline.visuals: Shot 'geological rock layers' -> Pixabay video
+2026-12-16 16:17:41,305 INFO pipeline.visuals: Shot 'geological rock layers' -> Pixabay video
+2026-12-16 16:17:41,444 INFO pipeline.visuals: Shot 'geological rock layers' -> Pixabay video
+2026-12-16 16:17:41,747 INFO pipeline.visuals: Shot 'ancient desert stones' -> Pixabay video
+2026-12-16 16:17:41,906 INFO pipeline.visuals: Shot 'ancient desert stones' -> Pixabay video
+2026-12-16 16:17:42,126 INFO pipeline.visuals: Shot 'ancient desert stones' -> Pixabay video
+2026-12-16 16:17:42,460 INFO pipeline.render: Caption self-test passed
+2026-12-16 16:17:59,919 INFO pipeline.render: Rendered 12 shot segments
+2026-12-16 16:18:00,210 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-16 16:18:12,561 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-richat-structure-eye-of-the-sahara-s1/richat-structure-eye-of-the-sahara-s1.mp4 (33.8s)
+2026-12-16 16:18:15,539 INFO pipeline.youtube: Upload 40%
+2026-12-16 16:18:15,633 INFO pipeline.youtube: Upload 81%
+2026-12-16 16:18:16,107 INFO pipeline.youtube: Uploaded video u69B595ygus (private, publishAt 2026-12-17T13:00:00.000Z)
+2026-12-16 16:18:16,131 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-16 16:18:16,132 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-16 16:18:16,136 INFO atlas: Facebook already posted today — skipping (one Reel/image/Story per day)
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-richat-structure-eye-of-the-sahara-s1
