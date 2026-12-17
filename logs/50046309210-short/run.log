@@ -1,0 +1,50 @@
+2026-12-17 11:52:14,812 INFO atlas: SHORT: The Eye of the Sahara: Nature's Giant Geologic Bullseye — Is the Eye of the Sahara an ancient crater or something stranger? (linked: False)
+2026-12-17 11:53:57,895 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-17 11:53:58,028 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-17 11:53:58,034 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-17 11:54:28,165 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-17 11:54:28,167 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-17 11:54:32,248 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-17 11:54:32,249 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-17 11:54:44,294 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-17 11:54:44,295 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-17 11:55:12,586 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-17 11:55:12,587 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-17 11:55:20,365 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-17 11:55:20,369 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-17 11:55:20,370 INFO pipeline.voice: TTS: 6 scenes in 1 request(s)
+2026-12-17 11:55:20,370 INFO pipeline.voice: TTS chunk 1/1 (97 words, scenes 1-6)
+2026-12-17 11:55:35,343 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-17 11:55:36,546 INFO pipeline.voice: Narration: 45.0s across 6 scenes
+2026-12-17 11:55:36,987 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-17 11:55:36,988 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-17 11:55:36,988 WARNING pipeline.visuals: _ai failed for 'Richat Structure satellite view': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-17 11:55:37,286 INFO pipeline.visuals: Shot 'Richat Structure satellite view' -> Pixabay image
+2026-12-17 11:55:37,922 INFO pipeline.visuals: Shot 'Richat Structure satellite view' -> Wikimedia Commons image
+2026-12-17 11:55:38,196 INFO pipeline.visuals: Shot 'meteorite space dark atmosphere' -> Pixabay video
+2026-12-17 11:55:38,338 INFO pipeline.visuals: Shot 'meteorite space dark atmosphere' -> Pixabay video
+2026-12-17 11:55:38,853 INFO pipeline.visuals: Shot 'geologist rock desert' -> Pixabay video
+2026-12-17 11:55:38,994 INFO pipeline.visuals: Shot 'geologist rock desert' -> Pixabay video
+2026-12-17 11:55:39,237 INFO pipeline.visuals: Shot 'mineral crystal rock macro' -> Pixabay video
+2026-12-17 11:55:39,325 INFO pipeline.visuals: Shot 'mineral crystal rock macro' -> Pixabay video
+2026-12-17 11:55:39,420 INFO pipeline.visuals: Shot 'mineral crystal rock macro' -> Pixabay video
+2026-12-17 11:55:40,131 INFO pipeline.visuals: Shot 'magma dome uplift cross section' -> Pixabay image
+2026-12-17 11:55:40,385 INFO pipeline.visuals: Shot 'magma dome uplift cross section' -> Pixabay image
+2026-12-17 11:55:40,608 INFO pipeline.visuals: Shot 'magma dome uplift cross section' -> Pixabay image
+2026-12-17 11:55:40,955 INFO pipeline.visuals: Shot 'magma dome uplift cross section' -> Pixabay image
+2026-12-17 11:55:41,316 INFO pipeline.visuals: Shot 'Richat Structure Mauritania landscape' -> Wikimedia Commons image
+2026-12-17 11:55:41,602 INFO pipeline.visuals: Shot 'Richat Structure Mauritania landscape' -> Wikimedia Commons image
+2026-12-17 11:55:41,835 INFO pipeline.visuals: Shot 'Richat Structure Mauritania landscape' -> Wikimedia Commons image
+2026-12-17 11:55:41,942 INFO pipeline.render: Caption self-test passed
+2026-12-17 11:56:15,474 INFO pipeline.render: Rendered 16 shot segments
+2026-12-17 11:56:15,955 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-17 11:56:36,851 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-richat-structure-eye-of-the-sahara-s2/richat-structure-eye-of-the-sahara-s2.mp4 (46.0s)
+2026-12-17 11:56:38,756 INFO pipeline.youtube: Upload 51%
+2026-12-17 11:56:39,257 INFO pipeline.youtube: Uploaded video -ci29l3n8-E (private, publishAt 2026-12-17T17:00:00.000Z)
+2026-12-17 11:56:39,281 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-17 11:56:39,281 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-17 11:56:41,146 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-17 11:57:35,266 INFO pipeline.facebook: Facebook Reel 2071076400246694 (published)
+2026-12-17 11:57:38,314 INFO pipeline.facebook: Facebook image post 111081986933784_1170812389018246
+2026-12-17 11:57:42,004 INFO pipeline.facebook: Facebook Story 1900809227591020
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-richat-structure-eye-of-the-sahara-s2
