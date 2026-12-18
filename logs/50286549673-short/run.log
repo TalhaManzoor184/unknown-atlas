@@ -1,0 +1,57 @@
+2026-12-18 11:33:15,305 INFO atlas: SHORT: The Klerksdorp Spheres: The 3-Billion-Year-Old Grooved Orbs — The 3-billion-year-old grooved spheres found deep in South African mines (linked: False)
+2026-12-18 11:33:16,109 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-18 11:33:16,113 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-18 11:33:46,241 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-18 11:33:46,242 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-18 11:34:02,859 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-18 11:34:02,862 INFO pipeline.research: Wikipedia research brief: 8514 chars from Klerksdorp sphere — Wikipedia, Stone spheres of Costa Rica — Wikipedia, Out-of-place artifact — Wikipedia
+2026-12-18 11:34:14,877 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-18 11:34:30,350 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-18 11:34:30,357 INFO pipeline.writer: Fact-check round 1: verdict=revise, 1 serious / 2 total issues
+2026-12-18 11:34:53,959 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-18 11:34:54,139 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-18 11:34:54,140 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-18 11:38:44,846 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-18 11:38:44,849 INFO pipeline.writer: Fact-check round 2: verdict=pass, 0 serious / 0 total issues
+2026-12-18 11:38:44,850 INFO pipeline.voice: TTS: 6 scenes in 1 request(s)
+2026-12-18 11:38:44,850 INFO pipeline.voice: TTS chunk 1/1 (103 words, scenes 1-6)
+2026-12-18 11:38:59,729 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-18 11:39:00,738 INFO pipeline.voice: Narration: 50.7s across 6 scenes
+2026-12-18 11:39:01,539 INFO pipeline.visuals: Shot 'dark underground mine' -> Pixabay video
+2026-12-18 11:39:01,741 INFO pipeline.visuals: Shot 'dark underground mine' -> Pixabay video
+2026-12-18 11:39:02,313 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-18 11:39:02,314 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-18 11:39:02,314 WARNING pipeline.visuals: _ai failed for 'Klerksdorp sphere': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-18 11:39:02,825 INFO pipeline.visuals: Shot 'Klerksdorp sphere' -> Pixabay image
+2026-12-18 11:39:03,238 INFO pipeline.visuals: Shot 'Klerksdorp sphere' -> Pixabay image
+2026-12-18 11:39:03,663 INFO pipeline.visuals: Shot 'Klerksdorp sphere' -> Pixabay image
+2026-12-18 11:39:03,987 INFO pipeline.visuals: Shot 'vintage geology book' -> Pixabay video
+2026-12-18 11:39:04,158 INFO pipeline.visuals: Shot 'vintage geology book' -> Pixabay video
+2026-12-18 11:39:04,328 INFO pipeline.visuals: Shot 'vintage geology book' -> Pixabay video
+2026-12-18 11:39:04,712 INFO pipeline.visuals: Shot 'pyrite mineral macro' -> Pixabay video
+2026-12-18 11:39:05,146 INFO pipeline.visuals: Shot 'pyrite mineral macro' -> Pixabay video
+2026-12-18 11:39:05,325 INFO pipeline.visuals: Shot 'pyrite mineral macro' -> Pixabay video
+2026-12-18 11:39:05,837 INFO pipeline.visuals: Shot 'layered sedimentary rock' -> Pixabay video
+2026-12-18 11:39:06,143 INFO pipeline.visuals: Shot 'layered sedimentary rock' -> Pixabay video
+2026-12-18 11:39:06,577 INFO pipeline.visuals: Shot 'layered sedimentary rock' -> Pixabay video
+2026-12-18 11:39:07,921 INFO pipeline.visuals: Shot 'Klerksdorp sphere display' -> Pixabay image
+2026-12-18 11:39:08,368 INFO pipeline.visuals: Shot 'Klerksdorp sphere display' -> Pixabay image
+2026-12-18 11:39:08,839 INFO pipeline.visuals: Shot 'Klerksdorp sphere display' -> Pixabay image
+2026-12-18 11:39:09,331 INFO pipeline.visuals: Shot 'Klerksdorp sphere display' -> Pixabay image
+2026-12-18 11:39:09,454 INFO pipeline.render: Caption self-test passed
+2026-12-18 11:39:34,348 INFO pipeline.render: Rendered 18 shot segments
+2026-12-18 11:39:34,785 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-18 11:39:51,507 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-klerksdorp-spheres-pyrophyllite-s1/klerksdorp-spheres-pyrophyllite-s1.mp4 (51.7s)
+2026-12-18 11:39:54,928 INFO pipeline.youtube: Upload 31%
+2026-12-18 11:39:55,339 INFO pipeline.youtube: Upload 62%
+2026-12-18 11:39:55,749 INFO pipeline.youtube: Upload 93%
+2026-12-18 11:39:56,468 INFO pipeline.youtube: Uploaded video _tM4_4bFgIc (private, publishAt 2026-12-18T17:00:00.000Z)
+2026-12-18 11:39:56,547 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-18 11:39:56,548 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-18 11:39:58,019 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-18 11:39:58,020 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-18 11:40:39,255 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-18 11:41:37,027 INFO pipeline.facebook: Facebook Reel 1890810541932878 (published)
+2026-12-18 11:41:41,689 INFO pipeline.facebook: Facebook image post 111081986933784_1171814962251322
+2026-12-18 11:41:47,037 INFO pipeline.facebook: Facebook Story 1306362461698353
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-klerksdorp-spheres-pyrophyllite-s1
