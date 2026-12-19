@@ -782,6 +782,25 @@
         "facebook_errors": [],
         "posted_on": "2026-12-18"
       }
+    },
+    "klerksdorp-spheres-pyrophyllite#1": {
+      "title": "The 3-Billion-Year-Old Grooved Spheres",
+      "video_id": "-7deBpI2rUA",
+      "url": "https://youtu.be/-7deBpI2rUA",
+      "privacy": "private",
+      "publish_at": "2026-12-19T17:00:00.000Z",
+      "seconds": 43,
+      "parent": "klerksdorp-spheres-pyrophyllite",
+      "at": "2026-12-19T11:02:02+00:00",
+      "facebook": {
+        "reel_id": "1189065786986697",
+        "reel_state": "published",
+        "reel_publish_at": "",
+        "photo_post_id": "111081986933784_1172820922150726",
+        "story_id": "4576549242620089",
+        "facebook_errors": [],
+        "posted_on": "2026-12-19"
+      }
     }
   }
 }
