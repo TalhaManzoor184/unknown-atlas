@@ -1,0 +1,46 @@
+2026-12-19 10:57:28,012 INFO atlas: SHORT: The Klerksdorp Spheres: The 3-Billion-Year-Old Grooved Orbs — Geology solves the ultimate out-of-place ancient artifact myth (linked: False)
+2026-12-19 10:58:45,180 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-19 10:58:45,319 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-19 10:58:45,323 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-19 10:59:15,508 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-19 10:59:15,510 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-19 11:00:41,264 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-19 11:00:41,268 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-19 11:00:41,269 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-19 11:00:41,269 INFO pipeline.voice: TTS chunk 1/1 (82 words, scenes 1-5)
+2026-12-19 11:00:53,995 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-19 11:00:55,020 INFO pipeline.voice: Narration: 41.8s across 5 scenes
+2026-12-19 11:00:55,256 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-19 11:00:55,257 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-19 11:00:55,257 WARNING pipeline.visuals: _ai failed for 'Klerksdorp sphere': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-19 11:00:55,684 INFO pipeline.visuals: Shot 'Klerksdorp sphere' -> Pixabay image
+2026-12-19 11:00:56,109 INFO pipeline.visuals: Shot 'Klerksdorp sphere' -> Pixabay image
+2026-12-19 11:00:56,513 INFO pipeline.visuals: Shot 'Klerksdorp sphere' -> Pixabay image
+2026-12-19 11:00:56,877 INFO pipeline.visuals: Shot 'dark museum display' -> Pixabay video
+2026-12-19 11:00:57,289 INFO pipeline.visuals: Shot 'dark museum display' -> Pixabay video
+2026-12-19 11:00:57,427 INFO pipeline.visuals: Shot 'dark museum display' -> Pixabay video
+2026-12-19 11:00:57,966 INFO pipeline.visuals: Shot 'geology laboratory inspection' -> Pixabay video
+2026-12-19 11:00:58,090 INFO pipeline.visuals: Shot 'geology laboratory inspection' -> Pixabay video
+2026-12-19 11:00:58,216 INFO pipeline.visuals: Shot 'geology laboratory inspection' -> Pixabay video
+2026-12-19 11:00:59,628 INFO pipeline.visuals: Shot 'Moqui marbles Utah' -> Wikimedia Commons image
+2026-12-19 11:00:59,909 INFO pipeline.visuals: Shot 'Moqui marbles Utah' -> Wikimedia Commons image
+2026-12-19 11:01:00,175 INFO pipeline.visuals: Shot 'Moqui marbles Utah' -> Wikimedia Commons image
+2026-12-19 11:01:00,686 INFO pipeline.visuals: Shot 'geological rock layers cliff' -> Pixabay video
+2026-12-19 11:01:00,876 INFO pipeline.visuals: Shot 'geological rock layers cliff' -> Pixabay video
+2026-12-19 11:01:01,005 INFO pipeline.visuals: Shot 'geological rock layers cliff' -> Pixabay video
+2026-12-19 11:01:01,146 INFO pipeline.visuals: Shot 'geological rock layers cliff' -> Pixabay video
+2026-12-19 11:01:01,249 INFO pipeline.render: Caption self-test passed
+2026-12-19 11:01:35,135 INFO pipeline.render: Rendered 16 shot segments
+2026-12-19 11:01:35,527 INFO pipeline.render: Music: atlas-deep-field.mp3
+2026-12-19 11:01:59,476 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-klerksdorp-spheres-pyrophyllite-s2/klerksdorp-spheres-pyrophyllite-s2.mp4 (42.8s)
+2026-12-19 11:02:01,710 INFO pipeline.youtube: Upload 32%
+2026-12-19 11:02:01,906 INFO pipeline.youtube: Upload 64%
+2026-12-19 11:02:02,123 INFO pipeline.youtube: Upload 96%
+2026-12-19 11:02:02,600 INFO pipeline.youtube: Uploaded video -7deBpI2rUA (private, publishAt 2026-12-19T17:00:00.000Z)
+2026-12-19 11:02:02,634 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-19 11:02:02,634 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-19 11:03:18,272 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-19 11:03:58,493 INFO pipeline.facebook: Facebook Reel 1189065786986697 (published)
+2026-12-19 11:04:02,057 INFO pipeline.facebook: Facebook image post 111081986933784_1172820922150726
+2026-12-19 11:04:06,952 INFO pipeline.facebook: Facebook Story 4576549242620089
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-klerksdorp-spheres-pyrophyllite-s2
