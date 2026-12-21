@@ -1,0 +1,55 @@
+2026-12-21 13:27:21,667 INFO atlas: SHORT: The Green Children of Woolpit: medieval England's Strangers — The surprising medical reason behind the Green Children of Woolpit (linked: False)
+2026-12-21 13:27:26,598 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-21 13:27:26,602 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-21 13:27:35,143 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-21 13:27:35,144 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-21 13:27:53,532 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-21 13:27:53,536 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-21 13:27:54,483 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-21 13:27:54,484 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 4 in 32s
+2026-12-21 13:28:31,713 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-21 13:28:31,835 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 13:28:31,837 WARNING pipeline.gemini: Gemini quota limit on gemini-3.5-flash-lite + google_search; retry 1 in 30s
+2026-12-21 13:29:01,990 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 13:29:01,991 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-21 13:29:07,537 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-21 13:29:07,541 INFO pipeline.writer: Fact-check round 1: verdict=revise, 2 serious / 5 total issues
+2026-12-21 13:29:10,924 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-21 13:29:15,345 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-21 13:29:15,349 INFO pipeline.writer: Fact-check round 2: verdict=revise, 0 serious / 4 total issues
+2026-12-21 13:29:15,350 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-21 13:29:15,350 INFO pipeline.voice: TTS chunk 1/1 (81 words, scenes 1-5)
+2026-12-21 13:29:27,169 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-21 13:29:28,025 INFO pipeline.voice: Narration: 38.2s across 5 scenes
+2026-12-21 13:29:28,515 INFO pipeline.visuals: Shot 'medieval forest mist' -> Pixabay video
+2026-12-21 13:29:28,723 INFO pipeline.visuals: Shot 'medieval forest mist' -> Pixabay video
+2026-12-21 13:29:29,190 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-21 13:29:29,191 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-21 13:29:29,191 WARNING pipeline.visuals: _ai failed for 'medieval manuscript page': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-21 13:29:29,607 INFO pipeline.visuals: Shot 'medieval manuscript page' -> Pixabay image
+2026-12-21 13:29:30,268 INFO pipeline.visuals: Shot 'medieval manuscript page' -> Pixabay image
+2026-12-21 13:29:30,867 INFO pipeline.visuals: Shot 'medieval manuscript page' -> Pixabay image
+2026-12-21 13:29:31,297 INFO pipeline.visuals: Shot 'raw green beans' -> Pixabay video
+2026-12-21 13:29:31,573 INFO pipeline.visuals: Shot 'raw green beans' -> Pixabay video
+2026-12-21 13:29:31,871 INFO pipeline.visuals: Shot 'pale skin child portrait' -> Pixabay video
+2026-12-21 13:29:32,156 INFO pipeline.visuals: Shot 'pale skin child portrait' -> Pixabay video
+2026-12-21 13:29:32,436 INFO pipeline.visuals: Shot 'pale skin child portrait' -> Pixabay video
+2026-12-21 13:29:32,865 INFO pipeline.visuals: Shot 'sunlight through trees' -> Pixabay video
+2026-12-21 13:29:33,082 INFO pipeline.visuals: Shot 'sunlight through trees' -> Pixabay video
+2026-12-21 13:29:33,522 INFO pipeline.visuals: Shot 'sunlight through trees' -> Pixabay video
+2026-12-21 13:29:33,846 INFO pipeline.visuals: Shot 'sunlight through trees' -> Pixabay video
+2026-12-21 13:29:34,059 INFO pipeline.render: Caption self-test passed
+2026-12-21 13:29:59,264 INFO pipeline.render: Rendered 14 shot segments
+2026-12-21 13:29:59,557 INFO pipeline.render: Music: atlas-unknown.mp3
+2026-12-21 13:30:15,613 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-green-children-of-woolpit-s2/green-children-of-woolpit-s2.mp4 (39.2s)
+2026-12-21 13:30:18,553 INFO pipeline.youtube: Upload 30%
+2026-12-21 13:30:18,958 INFO pipeline.youtube: Upload 61%
+2026-12-21 13:30:19,474 INFO pipeline.youtube: Upload 92%
+2026-12-21 13:30:20,612 INFO pipeline.youtube: Uploaded video 5lQuMRkb4O8 (private, publishAt 2026-12-21T17:00:00.000Z)
+2026-12-21 13:30:20,655 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-21 13:30:20,655 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-21 13:30:25,626 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-21 13:31:05,264 INFO pipeline.facebook: Facebook Reel 1435622205060814 (published)
+2026-12-21 13:31:08,279 INFO pipeline.facebook: Facebook image post 111081986933784_1174940505272101
+2026-12-21 13:31:14,193 INFO pipeline.facebook: Facebook Story 2377770942971254
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-green-children-of-woolpit-s2
