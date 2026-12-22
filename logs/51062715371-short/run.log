@@ -1,0 +1,63 @@
+2026-12-22 12:55:26,275 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 12:55:26,279 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-22 12:55:56,418 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 12:55:56,420 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-22 12:55:59,487 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 12:55:59,491 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-22 13:06:07,542 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-22 13:06:23,756 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 13:06:23,757 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-22 13:06:27,885 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-22 13:06:27,898 INFO pipeline.topics: Added 6 auto-generated topics
+2026-12-22 13:06:27,898 INFO atlas: SHORT: The Bronze Age Tin Route: Where Did Ancient Empires Get Their Metal? — How a tiny British island powered the entire Bronze Age (linked: False)
+2026-12-22 13:06:27,899 WARNING pipeline.research: Google Search grounding not available (Google Search grounding unavailable earlier in this run) — researching from Wikipedia instead
+2026-12-22 13:06:47,030 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-22 13:06:47,035 INFO pipeline.research: Wikipedia research brief: 5091 chars from Tin sources and trade during antiquity — Wikipedia, Bronze Age — Wikipedia, Late Bronze Age collapse — Wikipedia
+2026-12-22 13:06:48,625 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 13:06:48,626 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 1 in 8s
+2026-12-22 13:07:01,054 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-22 13:07:03,121 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 13:07:03,122 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 1 in 8s
+2026-12-22 13:07:12,992 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 13:07:12,993 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 2 in 16s
+2026-12-22 13:07:33,354 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-22 13:07:33,359 INFO pipeline.writer: Fact-check round 1: verdict=revise, 2 serious / 2 total issues
+2026-12-22 13:07:36,540 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-22 13:07:42,351 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-22 13:07:42,354 INFO pipeline.writer: Fact-check round 2: verdict=pass, 0 serious / 0 total issues
+2026-12-22 13:07:42,355 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-22 13:07:42,355 INFO pipeline.voice: TTS chunk 1/1 (95 words, scenes 1-5)
+2026-12-22 13:07:55,555 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-22 13:07:56,283 INFO pipeline.voice: Narration: 40.0s across 5 scenes
+2026-12-22 13:07:56,660 INFO pipeline.visuals: Shot 'ancient bronze artifact' -> Pixabay video
+2026-12-22 13:07:56,949 INFO pipeline.visuals: Shot 'ancient bronze artifact' -> Pixabay video
+2026-12-22 13:07:57,139 INFO pipeline.visuals: Shot 'ancient bronze artifact' -> Pixabay video
+2026-12-22 13:07:57,431 INFO pipeline.visuals: Shot 'scientific laboratory microscope' -> Pixabay video
+2026-12-22 13:07:57,651 INFO pipeline.visuals: Shot 'scientific laboratory microscope' -> Pixabay video
+2026-12-22 13:07:58,409 INFO pipeline.visuals: Shot 'map of UK coastline' -> Wikimedia Commons image
+2026-12-22 13:07:58,647 INFO pipeline.visuals: Shot 'map of UK coastline' -> Wikimedia Commons image
+2026-12-22 13:07:58,798 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-22 13:07:58,799 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-22 13:07:58,799 WARNING pipeline.visuals: _ai failed for 'map of UK coastline': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-22 13:08:00,256 INFO pipeline.visuals: Shot 'ancient ship painting' -> Wikimedia Commons image
+2026-12-22 13:08:00,676 INFO pipeline.visuals: Shot 'ancient ship painting' -> Wikimedia Commons image
+2026-12-22 13:08:01,147 INFO pipeline.visuals: Shot 'ancient ship painting' -> Wikimedia Commons image
+2026-12-22 13:08:01,975 INFO pipeline.visuals: Shot 'dramatic ocean cliffs' -> Pixabay video
+2026-12-22 13:08:02,488 INFO pipeline.visuals: Shot 'dramatic ocean cliffs' -> Pixabay video
+2026-12-22 13:08:05,394 INFO pipeline.visuals: Shot 'dramatic ocean cliffs' -> Pixabay video
+2026-12-22 13:08:05,477 INFO pipeline.render: Caption self-test passed
+2026-12-22 13:08:24,634 INFO pipeline.render: Rendered 14 shot segments
+2026-12-22 13:08:24,963 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-22 13:08:37,406 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-the-bronze-age-tin-route-s1/the-bronze-age-tin-route-s1.mp4 (41.0s)
+2026-12-22 13:08:39,586 INFO pipeline.youtube: Upload 41%
+2026-12-22 13:08:39,803 INFO pipeline.youtube: Upload 83%
+2026-12-22 13:08:40,253 INFO pipeline.youtube: Uploaded video _xHAabLe70A (private, publishAt 2026-12-22T17:00:00.000Z)
+2026-12-22 13:08:40,281 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-22 13:08:40,281 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-22 13:08:40,875 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-22 13:08:40,876 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 1 in 8s
+2026-12-22 13:08:50,558 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-22 13:09:28,405 INFO pipeline.facebook: Facebook Reel 1152971137491255 (published)
+2026-12-22 13:09:31,266 INFO pipeline.facebook: Facebook image post 111081986933784_1175930841839734
+2026-12-22 13:09:35,362 INFO pipeline.facebook: Facebook Story 1183134407406856
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-the-bronze-age-tin-route-s1
