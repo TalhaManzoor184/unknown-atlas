@@ -1,0 +1,71 @@
+2026-12-23 12:36:38,474 INFO atlas: SHORT: The Bronze Age Tin Route: Where Did Ancient Empires Get Their Metal? — The sunken cargo that proves global trade existed 3,500 years ago (linked: False)
+2026-12-23 12:43:38,858 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-23 12:43:38,862 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-23 12:43:49,867 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-23 12:43:49,868 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-23 12:46:38,806 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-23 12:46:38,913 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-23 12:46:38,916 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-23 12:47:09,041 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-23 12:47:09,042 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-23 12:47:12,642 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-23 12:47:12,644 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-23 12:47:21,537 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-23 12:47:21,539 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-23 12:47:43,487 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-23 12:47:43,489 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-23 12:47:46,025 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-23 12:47:46,032 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-23 12:47:46,033 INFO pipeline.voice: TTS: 6 scenes in 1 request(s)
+2026-12-23 12:47:46,034 INFO pipeline.voice: TTS chunk 1/1 (115 words, scenes 1-6)
+2026-12-23 12:48:01,004 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-23 12:48:02,129 INFO pipeline.voice: Narration: 52.5s across 6 scenes
+2026-12-23 12:48:26,406 WARNING pipeline.visuals: _pixabay_video failed for 'underwater shipwreck seabed': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2023/03/26/156152-811878153_small.mp4
+2026-12-23 12:48:26,792 INFO pipeline.visuals: Shot 'underwater shipwreck seabed' -> Pixabay image
+2026-12-23 12:48:50,922 WARNING pipeline.visuals: _pixabay_video failed for 'underwater shipwreck seabed': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2015/10/08/908-141851680_medium.mp4
+2026-12-23 12:48:51,151 INFO pipeline.visuals: Shot 'underwater shipwreck seabed' -> Pixabay image
+2026-12-23 12:49:15,287 WARNING pipeline.visuals: _pixabay_video failed for 'underwater shipwreck seabed': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2020/10/05/51594-465226691_large.mp4
+2026-12-23 12:49:15,536 INFO pipeline.visuals: Shot 'underwater shipwreck seabed' -> Pixabay image
+2026-12-23 12:49:16,026 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-23 12:49:16,027 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-23 12:49:16,027 WARNING pipeline.visuals: _ai failed for 'Uluburun tin ingot': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-23 12:49:16,337 INFO pipeline.visuals: Shot 'Uluburun tin ingot' -> Pixabay image
+2026-12-23 12:49:16,763 INFO pipeline.visuals: Shot 'Uluburun tin ingot' -> Pixabay image
+2026-12-23 12:49:17,183 INFO pipeline.visuals: Shot 'Uluburun tin ingot' -> Pixabay image
+2026-12-23 12:49:41,438 WARNING pipeline.visuals: _pixabay_video failed for 'molten bronze metal forge': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2023/02/25/152085-802335503_small.mp4
+2026-12-23 12:49:41,722 INFO pipeline.visuals: Shot 'molten bronze metal forge' -> Pixabay image
+2026-12-23 12:50:05,881 WARNING pipeline.visuals: _pixabay_video failed for 'molten bronze metal forge': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2016/06/27/3612-172488334_large.mp4
+2026-12-23 12:50:06,117 INFO pipeline.visuals: Shot 'molten bronze metal forge' -> Pixabay image
+2026-12-23 12:50:30,270 WARNING pipeline.visuals: _pixabay_video failed for 'molten bronze metal forge': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2025/03/06/262905_small.mp4
+2026-12-23 12:50:30,506 INFO pipeline.visuals: Shot 'molten bronze metal forge' -> Pixabay image
+2026-12-23 12:50:31,530 INFO pipeline.visuals: Shot 'Bronze Age Mediterranean trade map' -> Wikimedia Commons image
+2026-12-23 12:50:31,689 INFO pipeline.visuals: Shot 'Bronze Age Mediterranean trade map' -> Wikimedia Commons image
+2026-12-23 12:50:55,952 WARNING pipeline.visuals: _pixabay_video failed for 'rocky coastline cornwall waves': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2025/03/26/267891_large.mp4
+2026-12-23 12:50:56,247 INFO pipeline.visuals: Shot 'rocky coastline cornwall waves' -> Pixabay image
+2026-12-23 12:51:20,375 WARNING pipeline.visuals: _pixabay_video failed for 'rocky coastline cornwall waves': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2016/08/22/4712-179738602_large.mp4
+2026-12-23 12:51:20,669 INFO pipeline.visuals: Shot 'rocky coastline cornwall waves' -> Pixabay image
+2026-12-23 12:51:44,807 WARNING pipeline.visuals: _pixabay_video failed for 'rocky coastline cornwall waves': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2021/01/29/63396-506377624_small.mp4
+2026-12-23 12:51:45,558 INFO pipeline.visuals: Shot 'rocky coastline cornwall waves' -> Pixabay image
+2026-12-23 12:52:09,821 WARNING pipeline.visuals: _pixabay_video failed for 'bronze sword museum artifact': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2020/11/01/54033-476396486_large.mp4
+2026-12-23 12:52:10,106 INFO pipeline.visuals: Shot 'bronze sword museum artifact' -> Pixabay image
+2026-12-23 12:52:34,251 WARNING pipeline.visuals: _pixabay_video failed for 'bronze sword museum artifact': 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2018/11/13/19314-300877515_large.mp4
+2026-12-23 12:52:34,472 INFO pipeline.visuals: Shot 'bronze sword museum artifact' -> Pixabay image
+2026-12-23 12:52:58,661 INFO pipeline.visuals: Shot 'bronze sword museum artifact' -> Pixabay video
+2026-12-23 12:52:58,765 INFO pipeline.render: Caption self-test passed
+2026-12-23 12:53:39,099 INFO pipeline.render: Rendered 18 shot segments
+2026-12-23 12:53:39,676 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-23 12:54:03,682 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-the-bronze-age-tin-route-s2/the-bronze-age-tin-route-s2.mp4 (53.5s)
+2026-12-23 12:54:05,727 INFO pipeline.youtube: Upload 38%
+2026-12-23 12:54:05,867 INFO pipeline.youtube: Upload 76%
+2026-12-23 12:54:06,290 INFO pipeline.youtube: Uploaded video l1ufLH5SgF0 (private, publishAt 2026-12-23T17:00:00.000Z)
+2026-12-23 12:54:06,313 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-23 12:54:06,313 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-23 12:54:07,267 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-23 12:54:07,269 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 1 in 8s
+2026-12-23 12:54:16,296 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-23 12:54:16,297 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 2 in 16s
+2026-12-23 12:54:34,214 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-23 12:55:14,861 INFO pipeline.facebook: Facebook Reel 4257829974516096 (published)
+2026-12-23 12:55:18,411 INFO pipeline.facebook: Facebook image post 111081986933784_1176956341737184
+2026-12-23 12:55:21,988 INFO pipeline.facebook: Facebook Story 2207375756571362
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-the-bronze-age-tin-route-s2
