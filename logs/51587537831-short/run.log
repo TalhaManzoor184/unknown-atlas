@@ -1,0 +1,54 @@
+2026-12-24 12:44:21,974 INFO atlas: SHORT: The Hunga Tonga Eruption: The Sonic Wave That Circled Earth Four Times — The underwater volcano that exploded with the force of 100 atomic bombs (linked: False)
+2026-12-24 12:44:22,925 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-24 12:44:22,930 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-24 12:44:53,039 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-24 12:44:53,041 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-24 12:44:57,583 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-24 12:44:57,584 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-24 12:45:08,411 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-24 12:45:08,412 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-24 12:46:57,250 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-24 12:46:57,256 INFO pipeline.research: Wikipedia research brief: 9486 chars from 2022 Hunga Tonga–Hunga Haʻapai eruption and tsunami — Wikipedia, Hunga Tonga–Hunga Haʻapai — Wikipedia, Cumulonimbus flammagenitus — Wikipedia
+2026-12-24 12:46:59,257 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-24 12:46:59,259 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-24 12:47:11,317 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-24 12:47:11,318 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-24 12:53:00,924 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-24 12:53:02,938 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-24 12:53:02,939 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-24 12:58:17,604 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-24 12:58:17,611 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-24 12:58:17,612 INFO pipeline.voice: TTS: 6 scenes in 1 request(s)
+2026-12-24 12:58:17,612 INFO pipeline.voice: TTS chunk 1/1 (92 words, scenes 1-6)
+2026-12-24 12:58:30,356 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-24 12:58:31,568 INFO pipeline.voice: Narration: 42.9s across 6 scenes
+2026-12-24 12:58:31,893 INFO pipeline.visuals: Shot 'ocean explosion smoke' -> Pixabay video
+2026-12-24 12:58:32,014 INFO pipeline.visuals: Shot 'ocean explosion smoke' -> Pixabay video
+2026-12-24 12:58:32,098 INFO pipeline.visuals: Shot 'ocean explosion smoke' -> Pixabay video
+2026-12-24 12:58:32,639 INFO pipeline.visuals: Shot 'Hunga Tonga eruption satellite' -> Wikimedia Commons image
+2026-12-24 12:58:32,954 INFO pipeline.visuals: Shot 'Hunga Tonga eruption satellite' -> Wikimedia Commons image
+2026-12-24 12:58:33,104 INFO pipeline.visuals: Shot 'Hunga Tonga eruption satellite' -> Wikimedia Commons image
+2026-12-24 12:58:33,371 INFO pipeline.visuals: Shot 'lightning storm dark clouds' -> Pixabay video
+2026-12-24 12:58:33,506 INFO pipeline.visuals: Shot 'lightning storm dark clouds' -> Pixabay video
+2026-12-24 12:58:34,444 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-24 12:58:34,446 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-24 12:58:34,446 WARNING pipeline.visuals: _ai failed for 'Pacific ocean globe map': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-24 12:58:35,146 INFO pipeline.visuals: Shot 'barometer pressure gauge needle' -> Pixabay video
+2026-12-24 12:58:35,227 INFO pipeline.visuals: Shot 'barometer pressure gauge needle' -> Pixabay video
+2026-12-24 12:58:35,497 INFO pipeline.visuals: Shot 'deep ocean dark abyss' -> Pixabay video
+2026-12-24 12:58:35,575 INFO pipeline.visuals: Shot 'deep ocean dark abyss' -> Pixabay video
+2026-12-24 12:58:35,733 INFO pipeline.visuals: Shot 'deep ocean dark abyss' -> Pixabay video
+2026-12-24 12:58:35,999 INFO pipeline.render: Caption self-test passed
+2026-12-24 12:59:10,242 INFO pipeline.render: Rendered 14 shot segments
+2026-12-24 12:59:10,469 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-24 12:59:29,718 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-hunga-tonga-atmospheric-tsunami-s1/hunga-tonga-atmospheric-tsunami-s1.mp4 (43.9s)
+2026-12-24 12:59:31,630 INFO pipeline.youtube: Upload 49%
+2026-12-24 12:59:31,752 INFO pipeline.youtube: Upload 98%
+2026-12-24 12:59:32,163 INFO pipeline.youtube: Uploaded video uOVJGrnjIj4 (private, publishAt 2026-12-24T17:00:00.000Z)
+2026-12-24 12:59:32,183 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-24 12:59:32,183 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-24 13:01:29,035 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-24 13:02:10,715 INFO pipeline.facebook: Facebook Reel 2663833424054610 (published)
+2026-12-24 13:02:14,891 INFO pipeline.facebook: Facebook image post 111081986933784_1177981464968005
+2026-12-24 13:02:20,287 INFO pipeline.facebook: Facebook Story 1194591613151056
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-hunga-tonga-atmospheric-tsunami-s1
