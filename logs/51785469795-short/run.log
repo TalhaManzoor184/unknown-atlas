@@ -1,0 +1,44 @@
+2026-12-25 12:32:30,354 INFO atlas: SHORT: The Hunga Tonga Eruption: The Sonic Wave That Circled Earth Four Times — How a Pacific eruption sent shockwaves around the world four times (linked: False)
+2026-12-25 12:32:31,381 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-25 12:32:31,386 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-25 12:32:39,572 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-25 12:32:39,573 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-25 12:32:55,752 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-25 12:32:55,756 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-25 12:32:59,720 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-25 12:32:59,823 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-25 12:32:59,824 WARNING pipeline.gemini: Gemini quota limit on gemini-3.5-flash-lite + google_search; retry 1 in 30s
+2026-12-25 12:33:29,950 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-25 12:33:29,951 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-25 12:33:31,676 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-25 12:33:31,679 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-25 12:33:31,680 INFO pipeline.voice: TTS: 4 scenes in 1 request(s)
+2026-12-25 12:33:31,680 INFO pipeline.voice: TTS chunk 1/1 (90 words, scenes 1-4)
+2026-12-25 12:33:43,029 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-25 12:33:43,640 INFO pipeline.voice: Narration: 38.6s across 4 scenes
+2026-12-25 12:33:43,988 INFO pipeline.visuals: Shot 'volcano eruption ash plume' -> Pixabay video
+2026-12-25 12:33:44,275 INFO pipeline.visuals: Shot 'volcano eruption ash plume' -> Pixabay video
+2026-12-25 12:33:44,711 INFO pipeline.visuals: Shot 'volcano eruption ash plume' -> Pixabay video
+2026-12-25 12:33:45,786 INFO pipeline.visuals: Shot 'satellite image volcano plume' -> Wikimedia Commons image
+2026-12-25 12:33:46,091 INFO pipeline.visuals: Shot 'satellite image volcano plume' -> Wikimedia Commons image
+2026-12-25 12:33:46,428 INFO pipeline.visuals: Shot 'satellite image volcano plume' -> Wikimedia Commons image
+2026-12-25 12:33:47,007 INFO pipeline.visuals: Shot 'satellite image volcano plume' -> Wikimedia Commons image
+2026-12-25 12:33:48,660 INFO pipeline.visuals: Shot 'world map pressure wave lines' -> Wikimedia Commons image
+2026-12-25 12:33:49,210 INFO pipeline.visuals: Shot 'world map pressure wave lines' -> Wikimedia Commons image
+2026-12-25 12:33:49,774 INFO pipeline.visuals: Shot 'world map pressure wave lines' -> Wikimedia Commons image
+2026-12-25 12:33:50,398 INFO pipeline.visuals: Shot 'world map pressure wave lines' -> Wikimedia Commons image
+2026-12-25 12:33:50,700 INFO pipeline.visuals: Shot 'earth horizon space calm' -> Pixabay video
+2026-12-25 12:33:50,801 INFO pipeline.visuals: Shot 'earth horizon space calm' -> Pixabay video
+2026-12-25 12:33:51,083 INFO pipeline.render: Caption self-test passed
+2026-12-25 12:34:10,329 INFO pipeline.render: Rendered 13 shot segments
+2026-12-25 12:34:10,681 INFO pipeline.render: Music: atlas-deep-field.mp3
+2026-12-25 12:34:23,285 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-hunga-tonga-atmospheric-tsunami-s2/hunga-tonga-atmospheric-tsunami-s2.mp4 (39.6s)
+2026-12-25 12:34:25,394 INFO pipeline.youtube: Upload 53%
+2026-12-25 12:34:26,010 INFO pipeline.youtube: Uploaded video 1t85oTD8-7g (private, publishAt 2026-12-25T17:00:00.000Z)
+2026-12-25 12:34:26,036 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-25 12:34:26,036 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-25 12:34:27,724 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-25 12:35:06,340 INFO pipeline.facebook: Facebook Reel 1945771416864994 (published)
+2026-12-25 12:35:09,135 INFO pipeline.facebook: Facebook image post 111081986933784_1179178064848345
+2026-12-25 12:35:12,986 INFO pipeline.facebook: Facebook Story 1831078725690033
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-hunga-tonga-atmospheric-tsunami-s2
