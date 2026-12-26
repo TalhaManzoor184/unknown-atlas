@@ -1,0 +1,46 @@
+2026-12-26 11:52:57,637 INFO atlas: SHORT: The Lyubov Orlova: The Adrift Ghost Cruise Ship of the Atlantic — The abandoned cruise ship that vanished into the North Atlantic (linked: False)
+2026-12-26 11:52:58,604 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-26 11:52:58,608 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-26 11:53:28,731 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-26 11:53:28,732 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-26 11:53:34,825 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-26 11:53:34,827 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-26 11:53:53,673 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-26 11:53:53,674 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-26 11:54:11,472 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-26 11:54:11,473 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-26 11:54:18,196 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-26 11:54:18,199 INFO pipeline.research: Wikipedia research brief: 3893 chars from Lyubov Orlova — Wikipedia, MV Lyubov Orlova — Wikipedia, Lyubov — Wikipedia
+2026-12-26 11:54:21,827 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-26 11:54:23,088 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-26 11:54:23,095 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-26 11:54:23,095 INFO pipeline.voice: TTS: 6 scenes in 1 request(s)
+2026-12-26 11:54:23,095 INFO pipeline.voice: TTS chunk 1/1 (90 words, scenes 1-6)
+2026-12-26 11:54:34,515 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-26 11:54:35,522 INFO pipeline.voice: Narration: 35.6s across 6 scenes
+2026-12-26 11:54:36,037 INFO pipeline.visuals: Shot 'abandoned ship ocean' -> Pixabay video
+2026-12-26 11:54:36,168 INFO pipeline.visuals: Shot 'abandoned ship ocean' -> Pixabay video
+2026-12-26 11:54:36,537 INFO pipeline.visuals: Shot 'choppy ocean waves' -> Pixabay video
+2026-12-26 11:54:36,712 INFO pipeline.visuals: Shot 'choppy ocean waves' -> Pixabay video
+2026-12-26 11:54:36,957 INFO pipeline.visuals: Shot 'radar screen blinking' -> Pixabay video
+2026-12-26 11:54:37,136 INFO pipeline.visuals: Shot 'radar screen blinking' -> Pixabay video
+2026-12-26 11:54:37,777 INFO pipeline.visuals: Shot 'empty ocean horizon' -> Pixabay video
+2026-12-26 11:54:37,914 INFO pipeline.visuals: Shot 'empty ocean horizon' -> Pixabay video
+2026-12-26 11:54:38,103 INFO pipeline.visuals: Shot 'dark deep ocean' -> Pixabay video
+2026-12-26 11:54:38,217 INFO pipeline.visuals: Shot 'dark deep ocean' -> Pixabay video
+2026-12-26 11:54:38,414 INFO pipeline.visuals: Shot 'spinning globe map' -> Pixabay video
+2026-12-26 11:54:38,575 INFO pipeline.visuals: Shot 'spinning globe map' -> Pixabay video
+2026-12-26 11:54:38,942 INFO pipeline.render: Caption self-test passed
+2026-12-26 11:55:00,815 INFO pipeline.render: Rendered 12 shot segments
+2026-12-26 11:55:01,112 INFO pipeline.render: Music: atlas-unknown.mp3
+2026-12-26 11:55:14,937 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-the-rat-island-ghost-ship-s1/the-rat-island-ghost-ship-s1.mp4 (36.6s)
+2026-12-26 11:55:16,786 INFO pipeline.youtube: Upload 38%
+2026-12-26 11:55:16,916 INFO pipeline.youtube: Upload 77%
+2026-12-26 11:55:17,346 INFO pipeline.youtube: Uploaded video ga56cxIbR4g (private, publishAt 2026-12-26T17:00:00.000Z)
+2026-12-26 11:55:17,369 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-26 11:55:17,369 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-26 11:55:18,947 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-26 11:55:58,523 INFO pipeline.facebook: Facebook Reel 1075160635606155 (published)
+2026-12-26 11:56:01,620 INFO pipeline.facebook: Facebook image post 111081986933784_1180291074737044
+2026-12-26 11:56:05,455 INFO pipeline.facebook: Facebook Story 1195438939589672
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-the-rat-island-ghost-ship-s1
