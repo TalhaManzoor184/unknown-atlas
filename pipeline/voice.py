@@ -60,6 +60,35 @@ def _silences(path: Path) -> list[float]:
     return [(a + b) / 2 for a, b in zip(starts, ends)]
 
 
+def _gaps(path: Path, min_gap: float = 1.5) -> list[tuple[float, float]]:
+    """(start, length) of every pause longer than min_gap seconds inside the speech."""
+    r = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-i", str(path), "-af", f"silencedetect=noise=-38dB:d={min_gap}", "-f", "null", "-"],
+        capture_output=True, text=True,
+    )
+    starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r.stderr)]
+    lens = [float(x) for x in re.findall(r"silence_duration: ([\d.]+)", r.stderr)]
+    return list(zip(starts, lens))
+
+
+# Gemini TTS sometimes stops speaking partway (a short file) or leaves a long dead pause in the
+# middle; either way the reel's voice goes quiet halfway through. Both are checked per chunk.
+MAX_WORDS_PER_SEC = 3.6
+
+
+def _tts_problem(path: Path, text: str) -> str | None:
+    words = len(text.split())
+    total = duration(path)
+    gaps = _gaps(path)
+    inner = [(a, d) for a, d in gaps if a > 0.5 and a + d < total - 0.5]
+    if words >= 8 and total < words / MAX_WORDS_PER_SEC:
+        return f"only {total:.1f}s of audio for {words} words (cut short)"
+    if inner:
+        a, d = max(inner, key=lambda g: g[1])
+        return f"{d:.1f}s of silence at {a:.1f}s"
+    return None
+
+
 def _split_points(group, total: float, pauses: list[float], quiet: bool = False) -> list[float]:
     """Pick one pause near each expected scene boundary (expected = proportional to characters)."""
     chars = [len(s.narration) + 1 for s in group]
@@ -133,7 +162,13 @@ def narrate(scenes, workdir: Path, mock: bool = False) -> tuple[Path, list[dict]
                 pron = "; ".join(s.pronunciation for s in group if s.pronunciation)
                 if pron:
                     style += f" Pronunciation: {pron}"
-                chunk.write_bytes(_tts_with_patience(text, vc["name"], style))
+                for attempt in range(1, 4):
+                    chunk.write_bytes(_tts_with_patience(text, vc["name"], style))
+                    problem = _tts_problem(chunk, text)
+                    if not problem:
+                        break
+                    log.warning("TTS chunk %d attempt %d is broken: %s — %s", gi, attempt, problem,
+                                "retrying" if attempt < 3 else "keeping the last take")
         total = duration(chunk)
         cuts = [0.0, *_split_points(group, total, _silences(chunk)), total]
         for s, a, b in zip(group, cuts[:-1], cuts[1:]):
