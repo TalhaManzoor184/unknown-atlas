@@ -972,6 +972,25 @@
         "facebook_errors": [],
         "posted_on": "2026-12-28"
       }
+    },
+    "super-deep-borehole-sounds#1": {
+      "title": "What Soviets Found in Earth's Deepest Hole",
+      "video_id": "l42zqR908Xs",
+      "url": "https://youtu.be/l42zqR908Xs",
+      "privacy": "private",
+      "publish_at": "2026-12-30T13:00:00.000Z",
+      "seconds": 41,
+      "parent": "super-deep-borehole-sounds",
+      "at": "2026-12-29T14:02:41+00:00",
+      "facebook": {
+        "reel_id": "1862427652553278",
+        "reel_state": "published",
+        "reel_publish_at": "",
+        "photo_post_id": "111081986933784_1183773927722092",
+        "story_id": "1567179942125942",
+        "facebook_errors": [],
+        "posted_on": "2026-12-29"
+      }
     }
   }
 }
