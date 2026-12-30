@@ -1,0 +1,48 @@
+2026-12-30 13:04:39,577 INFO atlas: SHORT: Cahokia's Twin Mounds: The Hidden Engineering Behind America's First City — The massive ancient American city that was larger than London (linked: False)
+2026-12-30 13:04:40,435 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-30 13:04:40,440 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2026-12-30 13:05:10,557 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-30 13:05:10,559 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2026-12-30 13:05:14,034 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-30 13:05:14,035 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-30 13:05:25,936 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-30 13:05:25,938 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-30 13:07:36,240 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-30 13:07:36,241 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-30 13:07:36,516 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-30 13:07:36,518 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 4 in 32s
+2026-12-30 13:08:18,354 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-30 13:08:18,361 INFO pipeline.research: Wikipedia research brief: 5900 chars from Mound 72 — Wikipedia, Cahokia — Wikipedia, Cahokia Woodhenge — Wikipedia
+2026-12-30 13:08:25,505 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-30 13:08:29,433 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-30 13:08:29,437 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-30 13:08:29,438 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-30 13:08:29,438 INFO pipeline.voice: TTS chunk 1/1 (70 words, scenes 1-5)
+2026-12-30 13:08:41,084 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-30 13:08:42,080 INFO pipeline.voice: Narration: 30.6s across 5 scenes
+2026-12-30 13:08:42,622 INFO pipeline.visuals: Shot 'ancient earth mound landscape' -> Pixabay video
+2026-12-30 13:08:42,755 INFO pipeline.visuals: Shot 'ancient earth mound landscape' -> Pixabay video
+2026-12-30 13:08:43,394 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-30 13:08:43,395 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-30 13:08:43,395 WARNING pipeline.visuals: _ai failed for 'mississippi river valley map': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-30 13:08:45,117 INFO pipeline.visuals: Shot 'archaeological excavation site wood' -> Pixabay image
+2026-12-30 13:08:46,230 INFO pipeline.visuals: Shot 'archaeological excavation site wood' -> Wikimedia Commons image
+2026-12-30 13:08:46,699 INFO pipeline.visuals: Shot 'dense forest trees trunk' -> Pixabay video
+2026-12-30 13:08:46,980 INFO pipeline.visuals: Shot 'dense forest trees trunk' -> Pixabay video
+2026-12-30 13:08:47,291 INFO pipeline.visuals: Shot 'sunset over empty plains' -> Pixabay video
+2026-12-30 13:08:47,430 INFO pipeline.visuals: Shot 'sunset over empty plains' -> Pixabay video
+2026-12-30 13:08:47,523 INFO pipeline.render: Caption self-test passed
+2026-12-30 13:09:08,671 INFO pipeline.render: Rendered 9 shot segments
+2026-12-30 13:09:08,951 INFO pipeline.render: Music: atlas-tension.mp3
+2026-12-30 13:09:22,438 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-the-lost-city-of-cahokia-mounds-s1/the-lost-city-of-cahokia-mounds-s1.mp4 (31.6s)
+2026-12-30 13:09:24,662 INFO pipeline.youtube: Upload 61%
+2026-12-30 13:09:25,319 INFO pipeline.youtube: Uploaded video ZnWp-JHjyR0 (private, publishAt 2026-12-30T17:00:00.000Z)
+2026-12-30 13:09:25,361 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-30 13:09:25,361 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-30 13:09:26,052 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-30 13:09:26,053 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 1 in 8s
+2026-12-30 13:09:35,844 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-30 13:10:19,386 INFO pipeline.facebook: Facebook Reel 1468064625057783 (published)
+2026-12-30 13:10:22,971 INFO pipeline.facebook: Facebook image post 111081986933784_1184752720957546
+2026-12-30 13:10:28,858 INFO pipeline.facebook: Facebook Story 2420965598740700
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-the-lost-city-of-cahokia-mounds-s1
