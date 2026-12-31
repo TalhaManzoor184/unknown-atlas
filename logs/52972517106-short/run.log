@@ -1,0 +1,45 @@
+2026-12-31 13:24:34,260 INFO atlas: SHORT: Cahokia's Twin Mounds: The Hidden Engineering Behind America's First City — How did thousands build these colossal pyramids without metal tools? (linked: False)
+2026-12-31 13:25:00,534 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-31 13:25:00,540 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2026-12-31 13:25:13,858 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-31 13:25:13,859 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2026-12-31 13:25:33,132 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2026-12-31 13:25:33,136 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2026-12-31 13:25:36,948 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-31 13:25:37,051 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-31 13:25:37,053 WARNING pipeline.gemini: Gemini quota limit on gemini-3.5-flash-lite + google_search; retry 1 in 30s
+2026-12-31 13:26:07,163 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-31 13:26:07,164 WARNING pipeline.gemini: Google Search grounding unavailable (quota / free tier) — continuing without search
+2026-12-31 13:26:08,607 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-31 13:26:08,611 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2026-12-31 13:26:08,611 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2026-12-31 13:26:08,612 INFO pipeline.voice: TTS chunk 1/1 (78 words, scenes 1-5)
+2026-12-31 13:26:20,726 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-31 13:26:22,213 INFO pipeline.voice: Narration: 38.0s across 5 scenes
+2026-12-31 13:26:23,204 INFO pipeline.visuals: Shot 'Cahokia Mounds painting historical' -> Wikimedia Commons image
+2026-12-31 13:26:23,842 INFO pipeline.visuals: Shot 'Cahokia Mounds painting historical' -> Wikimedia Commons image
+2026-12-31 13:26:24,279 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2026-12-31 13:26:24,280 ERROR pipeline.visuals: Gemini image generation failed 3 times — disabling AI images for this video
+2026-12-31 13:26:24,280 WARNING pipeline.visuals: _ai failed for 'Mississippi river map vintage': Gemini quota [model=gemini-nano-banana-2.1]: Error code: 429 - {'error': {'message': 'Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://aistudio.google.com/rate-limit.', 'code': 'too_many_requests'}}
+2026-12-31 13:26:25,151 INFO pipeline.visuals: Shot 'Mississippi river map vintage' -> Wikimedia Commons image
+2026-12-31 13:26:26,455 INFO pipeline.visuals: Shot 'ancient earth mound construction baskets' -> Pixabay image
+2026-12-31 13:26:26,714 INFO pipeline.visuals: Shot 'ancient earth mound construction baskets' -> Pixabay image
+2026-12-31 13:26:27,597 INFO pipeline.visuals: Shot 'ancient earth mound construction baskets' -> Pixabay image
+2026-12-31 13:26:28,080 INFO pipeline.visuals: Shot 'dense forest river logs' -> Pixabay video
+2026-12-31 13:26:28,180 INFO pipeline.visuals: Shot 'dense forest river logs' -> Pixabay video
+2026-12-31 13:26:28,785 INFO pipeline.visuals: Shot 'Monks Mound Cahokia' -> Wikimedia Commons image
+2026-12-31 13:26:29,005 INFO pipeline.visuals: Shot 'Monks Mound Cahokia' -> Wikimedia Commons image
+2026-12-31 13:26:29,531 INFO pipeline.visuals: Shot 'Monks Mound Cahokia' -> Wikimedia Commons image
+2026-12-31 13:26:29,674 INFO pipeline.render: Caption self-test passed
+2026-12-31 13:27:04,186 INFO pipeline.render: Rendered 12 shot segments
+2026-12-31 13:27:04,547 INFO pipeline.render: Music: atlas-discovery.mp3
+2026-12-31 13:27:20,054 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-the-lost-city-of-cahokia-mounds-s2/the-lost-city-of-cahokia-mounds-s2.mp4 (39.0s)
+2026-12-31 13:27:21,830 INFO pipeline.youtube: Upload 68%
+2026-12-31 13:27:22,287 INFO pipeline.youtube: Uploaded video 9J4fDb0fd6Y (private, publishAt 2026-12-31T17:00:00.000Z)
+2026-12-31 13:27:22,308 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2026-12-31 13:27:22,308 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2026-12-31 13:27:23,782 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2026-12-31 13:28:03,556 INFO pipeline.facebook: Facebook Reel 1552838203389151 (published)
+2026-12-31 13:28:06,839 INFO pipeline.facebook: Facebook image post 111081986933784_1185828067516678
+2026-12-31 13:28:12,245 INFO pipeline.facebook: Facebook Story 1175547751549117
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-the-lost-city-of-cahokia-mounds-s2
