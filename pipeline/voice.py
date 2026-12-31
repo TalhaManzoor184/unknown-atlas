@@ -76,13 +76,45 @@ def _gaps(path: Path, min_gap: float = 1.5) -> list[tuple[float, float]]:
 MAX_WORDS_PER_SEC = 3.6
 
 
-def _tts_problem(path: Path, text: str) -> str | None:
-    words = len(text.split())
+def _speech_span(path: Path) -> tuple[float, float, float]:
+    """(total, leading silence, trailing silence) in seconds."""
     total = duration(path)
-    gaps = _gaps(path)
-    inner = [(a, d) for a, d in gaps if a > 0.5 and a + d < total - 0.5]
-    if words >= 8 and total < words / MAX_WORDS_PER_SEC:
-        return f"only {total:.1f}s of audio for {words} words (cut short)"
+    lead = trail = 0.0
+    for a, d in _gaps(path, min_gap=0.25):
+        if a <= 0.05:
+            lead = d
+        if a + d >= total - 0.05:
+            trail = total - a
+    return total, lead, trail
+
+
+def _tts_problem(path: Path, text: str) -> str | None:
+    """Catches the three ways a Gemini take goes quiet mid-reel:
+    the voice stops early and the rest of the file is silence (the check used to miss this, because
+    trailing silence is not 'inside' the speech), the file is simply too short, or a long dead pause."""
+    words = len(text.split())
+    total, lead, trail = _speech_span(path)
+    speech = total - lead - trail
+    if trail > 1.2:
+        return f"voice stops {trail:.1f}s before the end of the file"
+    if words >= 8 and speech < words / MAX_WORDS_PER_SEC:
+        return f"only {speech:.1f}s of speech for {words} words (cut short)"
+    inner = [(a, d) for a, d in _gaps(path) if a > lead + 0.1 and a + d < total - trail - 0.1]
+    if inner:
+        a, d = max(inner, key=lambda g: g[1])
+        return f"{d:.1f}s of silence at {a:.1f}s"
+    return None
+
+
+def _scene_problem(path: Path, text: str) -> str | None:
+    """Same checks on one scene's clip after the chunk is split (a bad split can also leave a scene silent)."""
+    words = len(text.split())
+    total = duration(path) if path.exists() and path.stat().st_size > 100 else 0.0
+    if total < 0.3:
+        return "no audio"
+    if words >= 4 and total < words / 4.2:
+        return f"only {total:.1f}s for {words} words"
+    inner = [(a, d) for a, d in _gaps(path, min_gap=1.3) if a > 0.1 and a + d < total - 0.1]
     if inner:
         a, d = max(inner, key=lambda g: g[1])
         return f"{d:.1f}s of silence at {a:.1f}s"
@@ -189,6 +221,25 @@ def narrate(scenes, workdir: Path, mock: bool = False) -> tuple[Path, list[dict]
              "-ar", "24000", "-ac", "1", "-sample_fmt", "s16", str(norm)],
             check=True,
         )
+        problem = None if mock else _scene_problem(norm, s.narration)
+        if problem:
+            log.warning("Scene %d voice is broken (%s) — regenerating this scene on its own", s.id, problem)
+            vc_style = vc["style"] + (f". Pronunciation: {s.pronunciation}" if s.pronunciation else "")
+            for attempt in range(1, 3):
+                wav.write_bytes(_tts_with_patience(s.narration, vc["name"], vc_style))
+                subprocess.run(
+                    ["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav),
+                     "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
+                     "-ar", "24000", "-ac", "1", "-sample_fmt", "s16", str(norm)],
+                    check=True,
+                )
+                problem = _scene_problem(norm, s.narration)
+                if not problem:
+                    log.info("Scene %d voice fixed on attempt %d", s.id, attempt)
+                    break
+            if problem:
+                raise RuntimeError(f"Scene {s.id} narration is still broken after retries ({problem}); "
+                                   "not uploading a reel with a muted voice")
         d = duration(norm)
         timeline.append({"id": s.id, "start": t, "end": t + d, "duration": d + gap})
         t += d + gap
