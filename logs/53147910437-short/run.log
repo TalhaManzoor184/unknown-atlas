@@ -1,0 +1,51 @@
+2027-01-01 13:54:15,299 INFO atlas: SHORT: Oklo's Natural Nuclear Reactors: Earth's Two-Billion-Year-Old Atomic Plants — Earth's first nuclear reactor was built by nature 2 billion years ago (linked: False)
+2027-01-01 13:54:16,246 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2027-01-01 13:54:16,252 WARNING pipeline.gemini: Gemini quota limit on gemini-3.8-flash + google_search; retry 1 in 30s
+2027-01-01 13:54:46,383 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 429 Too Many Requests"
+2027-01-01 13:54:46,384 WARNING pipeline.research: Google Search grounding not available (Google Search grounding quota [model=gemini-3.8-flash]: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and bil) — researching from Wikipedia instead
+2027-01-01 14:00:51,447 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2027-01-01 14:00:51,449 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 1 in 8s
+2027-01-01 14:01:01,340 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2027-01-01 14:01:01,341 WARNING pipeline.gemini: Gemini transient error on gemini-3.8-flash; retry 2 in 16s
+2027-01-01 14:02:02,328 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2027-01-01 14:02:02,329 WARNING pipeline.gemini: gemini-3.8-flash overloaded — switching to fallback text model gemini-3.5-flash-lite
+2027-01-01 14:02:11,067 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2027-01-01 14:02:11,073 INFO pipeline.research: Wikipedia research brief: 5962 chars from Oklo — Wikipedia, Natural nuclear fission reactor — Wikipedia, Small modular reactor — Wikipedia
+2027-01-01 14:02:12,125 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 503 Service Unavailable"
+2027-01-01 14:02:12,126 WARNING pipeline.gemini: Gemini transient error on gemini-3.5-flash-lite; retry 1 in 8s
+2027-01-01 14:02:23,370 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2027-01-01 14:02:25,453 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2027-01-01 14:02:25,457 INFO pipeline.writer: Fact-check round 1: verdict=pass, 0 serious / 0 total issues
+2027-01-01 14:02:25,458 INFO pipeline.voice: TTS: 5 scenes in 1 request(s)
+2027-01-01 14:02:25,458 INFO pipeline.voice: TTS chunk 1/1 (85 words, scenes 1-5)
+2027-01-01 14:02:37,433 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2027-01-01 14:02:39,008 INFO pipeline.voice: Narration: 39.3s across 5 scenes
+2027-01-01 14:02:39,280 INFO pipeline.visuals: Shot 'underground rock mineral veins' -> Pixabay video
+2027-01-01 14:02:39,443 INFO pipeline.visuals: Shot 'underground rock mineral veins' -> Pixabay video
+2027-01-01 14:02:41,084 INFO pipeline.visuals: Shot 'scientific laboratory nineteen seventies' -> Wikimedia Commons image
+2027-01-01 14:02:41,405 INFO pipeline.visuals: Shot 'scientific laboratory nineteen seventies' -> Wikimedia Commons image
+2027-01-01 14:02:41,733 INFO pipeline.visuals: Shot 'scientific laboratory nineteen seventies' -> Wikimedia Commons image
+2027-01-01 14:02:42,276 INFO pipeline.visuals: Shot 'glowing uranium mineral rock' -> Pixabay video
+2027-01-01 14:02:42,714 INFO pipeline.visuals: Shot 'glowing uranium mineral rock' -> Pixabay video
+2027-01-01 14:02:43,257 INFO pipeline.visuals: Shot 'glowing uranium mineral rock' -> Pixabay video
+2027-01-01 14:02:43,560 INFO pipeline.visuals: Shot 'underground water dripping rocks' -> Pixabay video
+2027-01-01 14:02:43,722 INFO pipeline.visuals: Shot 'underground water dripping rocks' -> Pixabay video
+2027-01-01 14:02:43,862 INFO pipeline.visuals: Shot 'underground water dripping rocks' -> Pixabay video
+2027-01-01 14:02:44,078 INFO pipeline.visuals: Shot 'underground water dripping rocks' -> Pixabay video
+2027-01-01 14:02:44,388 INFO pipeline.visuals: Shot 'deep earth glowing cracks' -> Pixabay video
+2027-01-01 14:02:44,553 INFO pipeline.visuals: Shot 'deep earth glowing cracks' -> Pixabay video
+2027-01-01 14:02:44,699 INFO pipeline.visuals: Shot 'deep earth glowing cracks' -> Pixabay video
+2027-01-01 14:02:44,811 INFO pipeline.render: Caption self-test passed
+2027-01-01 14:03:14,808 INFO pipeline.render: Rendered 15 shot segments
+2027-01-01 14:03:15,168 INFO pipeline.render: Music: atlas-deep-field.mp3
+2027-01-01 14:03:33,893 INFO pipeline.render: Final video: /home/runner/work/unknown-atlas/unknown-atlas/output/short-the-spontaneous-nuclear-reactors-of-oklo-s1/the-spontaneous-nuclear-reactors-of-oklo-s1.mp4 (40.3s)
+2027-01-01 14:03:35,666 INFO pipeline.youtube: Upload 42%
+2027-01-01 14:03:35,845 INFO pipeline.youtube: Upload 84%
+2027-01-01 14:03:36,381 INFO pipeline.youtube: Uploaded video ifjP9MlDK5w (private, publishAt 2027-01-02T13:00:00.000Z)
+2027-01-01 14:03:36,412 WARNING googleapiclient.http: Encountered 403 Forbidden with reason "insufficientPermissions"
+2027-01-01 14:03:36,413 WARNING pipeline.youtube: Caption upload failed: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned "Request had insufficient authentication scopes.". Details: "[{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}]">
+2027-01-01 14:03:37,922 INFO httpx: HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/interactions "HTTP/1.1 200 OK"
+2027-01-01 14:04:16,740 INFO pipeline.facebook: Facebook Reel 4593821357546427 (published)
+2027-01-01 14:04:19,876 INFO pipeline.facebook: Facebook image post 111081986933784_1187143600718458
+2027-01-01 14:04:24,836 INFO pipeline.facebook: Facebook Story 2271327846879291
+OUTPUT_DIR=/home/runner/work/unknown-atlas/unknown-atlas/output/short-the-spontaneous-nuclear-reactors-of-oklo-s1
